@@ -47,7 +47,7 @@ This is the fix for the proximity problem, and it is the step most contractors s
 
 ## Problem 5: your website describes services instead of answering questions
 
-A page that lists “we offer AC repair, installation, and maintenance” gives Google little to rank and gives AI answer engines nothing to quote. A page that answers the questions customers actually ask, “why is my AC freezing up,” “how much does AC repair cost in Daytona,” “why is my power bill so high in summer”, gives both something to work with. This is also increasingly how you show up when someone asks Google's AI or ChatGPT for a recommendation, since those answers pull from content that clearly addresses real questions.
+A page that lists “we offer AC repair, installation, and maintenance” gives Google little to rank and gives AI answer engines nothing to quote. A page that answers the questions customers actually ask, “why is my AC freezing up,” “how much does AC repair cost in Daytona,” “why is my power bill so high in summer”, gives both something to work with. This is also increasingly how you show up when someone asks Google's AI or ChatGPT for a recommendation, since those answers pull from content that clearly addresses real questions. We cover the AI side step by step in our guide to [getting an HVAC, plumbing, or electrical company named by ChatGPT](https://aiogrowthseo.com/blog/geo-home-services-contractors-ai).
 
 ## The Florida seasonal factor most guides miss
 
