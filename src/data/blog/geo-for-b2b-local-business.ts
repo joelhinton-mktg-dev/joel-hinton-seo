@@ -38,7 +38,7 @@ Here is what a practical plan looks like for a local business selling to other b
 | Target vendor-selection queries | Content for 'best [service] provider' questions | That is where AI shortlists vendors |
 | Make your specifics unmistakable | Exact services, industries served, service area | AI can only shortlist you if it can place you |
 
-The foundation steps overlap with any good local GEO plan; the difference is the B2B layer on top, content and signals aimed at a professional buyer's due diligence rather than a consumer's quick choice. If you are still weighing whether GEO is worth the investment for your business at all, start with our honest take on [whether GEO is worth it for a small business](https://aiogrowthseo.com/blog/is-geo-worth-it-small-business), and then our guide to [whether your business needs GEO](https://aiogrowthseo.com/blog/does-your-business-need-geo) to judge the timing.
+The foundation steps overlap with any good local GEO plan, and our guide to [getting your business recommended by AI](https://aiogrowthseo.com/blog/how-to-get-recommended-by-ai) walks through them one at a time; the difference is the B2B layer on top, content and signals aimed at a professional buyer's due diligence rather than a consumer's quick choice. If you are still weighing whether GEO is worth the investment for your business at all, start with our honest take on [whether GEO is worth it for a small business](https://aiogrowthseo.com/blog/is-geo-worth-it-small-business), and then our guide to [whether your business needs GEO](https://aiogrowthseo.com/blog/does-your-business-need-geo) to judge the timing.
 
 ## The B2B advantage most providers miss
 
