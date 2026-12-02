@@ -175,7 +175,7 @@ export const daytonaBeachLocalContent: LocalContentSection[] = [
   },
   {
     heading: 'A Daytona Company, Literally',
-    body: `This is our home base — our office is in the 32114. We serve the whole metro from here: [Holly Hill](/areas-we-serve/holly-hill), [Port Orange](/areas-we-serve/port-orange), [Ormond Beach](/areas-we-serve/ormond-beach), and the rest of the county. Month-to-month plans, no long-term contracts, and reporting that shows exactly what moved.`,
+    body: `This is our home base: our office is in the 32114. We serve the whole metro from here: [Holly Hill](/areas-we-serve/holly-hill), [Port Orange](/areas-we-serve/port-orange), [Ormond Beach](/areas-we-serve/ormond-beach), and the rest of the county. Month-to-month plans, no long-term contracts, and reporting that shows exactly what moved. If you are weighing us against the other SEO companies in town, we wrote [an honest comparison of Daytona Beach SEO companies](/blog/best-seo-companies-daytona-beach), us included.`,
   },
   {
     heading: 'AI Visibility Services in Daytona Beach',

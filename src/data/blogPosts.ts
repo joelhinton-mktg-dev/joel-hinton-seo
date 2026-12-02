@@ -45,6 +45,7 @@ import { topicalAuthorityForAiSearchPost } from './blog/topical-authority-for-ai
 import { geoPricingExplainedPost } from './blog/geo-pricing-explained';
 import { geoForB2bLocalBusinessPost } from './blog/geo-for-b2b-local-business';
 import { geoForMultiLocationBusinessPost } from './blog/geo-for-multi-location-business';
+import { bestSeoCompaniesDaytonaBeachPost } from './blog/best-seo-companies-daytona-beach';
 
 const legacyBlogPosts: BlogPost[] = [
   {
@@ -1219,5 +1220,6 @@ export const blogPosts: BlogPost[] = [
   geoPricingExplainedPost,
   geoForB2bLocalBusinessPost,
   geoForMultiLocationBusinessPost,
+  bestSeoCompaniesDaytonaBeachPost,
   ...localClusterPosts,
 ];
