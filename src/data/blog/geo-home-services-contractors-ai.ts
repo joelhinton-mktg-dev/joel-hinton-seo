@@ -62,6 +62,8 @@ What that looks like for each trade:
 - **Plumbing.** Name the services: water heater repair and replacement, drain cleaning, leak detection, repiping, sewer line work. If you take emergency calls, say the hours in plain words on your profile and site. Reviews that say "fixed a slab leak in Deltona" do more than ten that say "great job."
 - **Electrical.** Name the services: panel upgrades, EV charger installation, generator installs, rewiring, lighting. Electrical buyers ask about safety and licensing, so put your Florida license number on your site and profile, and keep it identical to how it appears on the state's DBPR license lookup.
 
+The Google side of the same split, how each trade searches and what to build for it, is in our guide to [SEO for plumbers, HVAC companies, and electricians in Daytona Beach](https://aiogrowthseo.com/blog/seo-for-home-service-businesses-daytona).
+
 Across all three, photos do quiet work. A profile with recent photos of real installs, your branded truck in a recognizable neighborhood, and your crew on the job reads as an active business. Stock photos say nothing about you.
 
 Reviews deserve a second note because they do the most work for a contractor. A steady flow of recent reviews that name the job and the neighborhood is worth more than a big pile of old "great service, 5 stars" reviews, because the specific ones give the AI the exact language it needs to match you to a homeowner's question. If your Volusia trade is well-reviewed but the reviews are generic and stale, that is the first thing to fix, and it is the same fix that helps you [stop getting buried on Google](https://aiogrowthseo.com/blog/why-volusia-hvac-businesses-buried-google).
