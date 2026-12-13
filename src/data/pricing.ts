@@ -388,6 +388,37 @@ export const roiComparison = {
   ],
 } as const;
 
+/**
+ * Install-first ladder (confirmed by Joel 2026-12-12):
+ * Course $297 (DIY) -> Install (one-time, the default offer) -> Guidance attach -> DFY monthly
+ * (The Answer Engine, reserved for multi-location and larger businesses).
+ * Tier names are working names. Publish the range and what an install is, not per-tier feature lists.
+ * No guarantee on the install; the 90-day AI-naming guarantee stays with the DFY offer only.
+ */
+export const installOffer = {
+  name: 'Agentic SEO Install',
+  oneLine: 'We build your AI visibility system, hand you the keys, and train you to run it.',
+  priceRange: '$2,500 to $5,000',
+  priceFrom: '$2,500',
+  priceTo: '$5,000',
+  billing: 'one-time',
+  tiers: [
+    { name: 'Core Install', price: '$2,500' },
+    { name: 'Install + Kickstart', price: '$3,500' },
+    { name: 'Install + Launch', price: '$5,000' },
+  ],
+  timeToRun: 'about 30 minutes a week',
+} as const;
+
+/** Guidance attach: monthly review for install buyers only. They still run the system. */
+export const guidanceAttach = {
+  name: 'Guidance',
+  price: '$500/mo',
+  monthly: '$500',
+  eligibility: 'Install buyers only',
+  description: 'We review your queue and results with you each month. You still run it.',
+} as const;
+
 export const geoOfferProse = {
   buildMonthly: `a one-time ${geoOffer.build} build plus ${geoOffer.monthly.replace('/mo', '')} a month`,
   full: `${geoOffer.offerName}: a one-time ${geoOffer.build} build plus ${geoOffer.monthly.replace('/mo', '')} a month. ${geoOffer.term}, with a ${geoOffer.guarantee}.`,
