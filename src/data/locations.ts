@@ -54,7 +54,7 @@ export const locations: Location[] = [
     slug: 'daytona-beach',
     city: 'Daytona Beach',
     region: 'Volusia County',
-    tagline: 'NASCAR Culture & Motorsports Expert',
+    tagline: 'NASCAR Culture & Motorsports Town',
     description: 'Born and raised in Daytona Beach, I understand the unique psychology that drives our community - from NASCAR Nation to beach tourism, from snowbird seasons to Bike Week crowds.',
     isHomeBase: true,
     features: ['NASCAR Culture', 'Beach Tourism', 'Motorsports Events', 'Snowbird Season'],
@@ -63,23 +63,22 @@ export const locations: Location[] = [
     nearbyAreas: ['Ormond Beach', 'Port Orange', 'South Daytona', 'Holly Hill'],
     coordinates: { latitude: '29.2108', longitude: '-81.0228' },
     seo: {
-      metaTitle: 'Local SEO Services in Daytona Beach, Florida',
-      metaDescription: 'We help Daytona Beach contractors, clinics, and service businesses get found first in local search. Home field advantage — we know this market.',
-      keywords: ['Daytona Beach digital marketing', 'NASCAR marketing', 'motorsports tourism', 'beach lifestyle marketing', 'Daytona SEO']
+      metaTitle: 'Daytona Beach, FL: Areas & Businesses We Serve',
+      metaDescription: 'The Daytona Beach neighborhoods and businesses we work with, from beachside to LPGA, and how visitor and resident searches differ in each part of town.',
+      keywords: ['Daytona Beach service area', 'Daytona Beach neighborhoods', 'Daytona Beach business marketing', 'motorsports tourism']
     },
     uniqueSellingPoints: [
-      { title: 'NASCAR Culture Expertise', description: 'Deep understanding of motorsports tourism and race-week marketing psychology.' },
+      { title: 'NASCAR Culture Knowledge', description: 'Deep understanding of motorsports tourism and race-week marketing psychology.' },
       { title: 'Beach Tourism Marketing', description: 'Seasonal strategies for snowbirds, spring breakers, and year-round visitors.' },
       { title: 'Home Base Advantage', description: 'Same-day meetings, fastest response times, and deep community connections.' }
     ],
-    heroHeadline: 'Daytona Beach SEO Company',
-    heroTagline: 'for Local Service Businesses',
-    dateModified: '2026-11-26T10:00:00Z',
-    // The first three entries match the default FAQs LocationPage renders when none are set.
+    heroHeadline: 'Helping Daytona Beach Businesses Get Found,',
+    heroTagline: 'From Beachside to LPGA',
+    dateModified: '2026-12-16T10:00:00Z',
     faqs: [
       {
         question: 'Do you specialize in Daytona Beach marketing?',
-        answer: 'Yes! We have deep expertise in Daytona Beach and Volusia County. We understand the local market, demographics, and what drives business success in this area.',
+        answer: 'Yes. Daytona Beach is our home base, and we work across Volusia County. We plan around how each part of town searches, from beachside visitors to mainland residents.',
       },
       {
         question: 'What industries do you serve in Daytona Beach?',
@@ -87,7 +86,7 @@ export const locations: Location[] = [
       },
       {
         question: 'How quickly can I see results?',
-        answer: 'For [local SEO](/services/local-seo) in Daytona Beach, most clients see improvements within 30-90 days. Paid advertising can generate leads within days. We provide clear timelines based on your specific goals.',
+        answer: 'For [local SEO](/services/local-seo) in Daytona Beach, we are seeing page one in 45 to 60 days, with many terms in the top 30. Results are measured, never promised, and competitive searches take longer.',
       },
       {
         question: 'Is SEO still relevant in 2026?',

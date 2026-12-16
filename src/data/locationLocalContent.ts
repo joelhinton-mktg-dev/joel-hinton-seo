@@ -154,24 +154,24 @@ export const flaglerBeachLocalContent: LocalContentSection[] = [
 
 export const daytonaBeachLocalContent: LocalContentSection[] = [
   {
-    heading: 'Local SEO Services in Daytona Beach, Florida',
-    body: `Daytona Beach is the most competitive local-search market in Volusia County, and the most misunderstood. Half the businesses here optimize like they're chasing tourists; half ignore tourists entirely. The right answer depends on where you sit. A beachside restaurant near the Boardwalk lives on visitor searches that spike with every event weekend. An HVAC company off Bellevue Avenue lives on year-round resident demand from neighborhoods tourists never see. Our [local SEO services in Daytona Beach](/services/local-seo) start by asking which economy you're actually in. Most agencies never ask.`,
+    heading: 'Where We Work in Daytona Beach',
+    body: `Daytona Beach is the most competitive local-search market in Volusia County, and the most misunderstood. Half the businesses here optimize like they're chasing tourists; half ignore tourists entirely. The right answer depends on where you sit. A beachside restaurant near the Boardwalk lives on visitor searches that spike with every event weekend. An HVAC company off Bellevue Avenue lives on year-round resident demand from neighborhoods tourists never see. Our [Daytona local SEO service](/services/local-seo) starts by asking which economy you're actually in. Most agencies never ask.`,
   },
   {
-    heading: 'What our Daytona Beach SEO service includes',
-    body: `Every engagement starts with the searches that produce calls in Daytona Beach: the map pack, your Google Business Profile, and the service pages behind them. The monthly work is specific. We publish and improve service and location pages, keep your listings accurate, build reviews into a system instead of a hope, and report rankings and calls in plain numbers. There are no contracts. The service is month to month, and the reporting is what keeps us accountable.`,
+    heading: 'What Working With Us in Daytona Looks Like',
+    body: `We start with your part of town and the customers you want more of, then look at what shows up today when they search. From there the work covers your Google Business Profile, your pages, your listings, and your reviews, with rankings and calls reported in plain numbers. It is month to month, with no contracts. The full scope, process, and pricing live on our [local SEO services in Daytona Beach](/services/local-seo) page. For the bigger picture, start with [Daytona Beach SEO](/) on our homepage.`,
   },
   {
     heading: 'Two Daytonas, Two Search Strategies',
-    body: `The visitor economy runs on the event calendar: Speedweeks and the 500 in February, Bike Week in March, spring break, summer families, Biketoberfest in October. Search demand for restaurants, bars, auto service, and things-to-do multiplies during those windows, and the winners locked in their Google Business Profile, photos, and reviews weeks earlier. The resident economy — ISB and Beville Road corridors, Midtown, the growing LPGA area — searches like any American suburb: home services, healthcare, auto repair, legal. Steadier, higher lifetime value, and won with fundamentals: complete profiles, review velocity, consistent citations, and pages that name real neighborhoods.`,
+    body: `The visitor economy runs on the event calendar: Speedweeks and the 500 in February, Bike Week in March, spring break, summer families, Biketoberfest in October. Search demand for restaurants, bars, auto service, and things-to-do multiplies during those windows, and the winners locked in their Google Business Profile, photos, and reviews weeks earlier. The resident economy (the ISB and Beville Road corridors, Midtown, and the growing LPGA area) searches like any American suburb: home services, healthcare, auto repair, legal. Steadier, higher lifetime value, and won with fundamentals: complete profiles, review velocity, consistent citations, and pages that name real neighborhoods.`,
   },
   {
     heading: 'The Growth Is Inland',
-    body: `The LPGA corridor is where Daytona's new rooftops are — new households with no established favorites, searching "near me" for everything from dentists to lawn care. Businesses that build visibility there now inherit customers for a decade. Our [map pack guide](/blog/how-to-rank-daytona-beach-map-pack) breaks down the exact mechanics we use.`,
+    body: `The LPGA corridor is where Daytona's new rooftops are: new households with no established favorites, searching "near me" for everything from dentists to lawn care. Businesses that build visibility there now inherit customers for a decade. Our [map pack guide](/blog/how-to-rank-daytona-beach-map-pack) breaks down the exact mechanics we use.`,
   },
   {
     heading: 'AI Search Is Already Here',
-    body: `Ask ChatGPT for "a good roofer in Daytona Beach" and it gives names. Whether yours comes up is decided by [GEO optimization](/services/geo-optimization) — structured data, consistent business information, and content AI systems can verify. We build it into every plan, and AI-driven queries are already appearing in our own Search Console data for this market.`,
+    body: `Ask ChatGPT for "a good roofer in Daytona Beach" and it gives names. Whether yours comes up is decided by [GEO optimization](/services/geo-optimization): structured data, consistent business information, and content AI systems can verify. We build it into every plan, and AI-driven queries are already appearing in our own Search Console data for this market.`,
   },
   {
     heading: 'A Daytona Company, Literally',

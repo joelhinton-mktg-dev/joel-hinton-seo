@@ -255,7 +255,7 @@ export default function LocalSEOPage() {
   return (
     <>
       <CoreServiceSchema
-        name="Local SEO Services in Daytona Beach, Florida — Volusia County"
+        name="Local SEO Services in Daytona Beach, Florida (Volusia County)"
         description="Local SEO for Daytona Beach and Volusia County businesses. Map pack rankings, GBP optimization, and content that gets you found. Month-to-month, no contracts."
         url="https://aiogrowthseo.com/services/local-seo"
       />
@@ -278,7 +278,7 @@ export default function LocalSEOPage() {
             <div className="text-center mb-16">
               <Badge variant="secondary" className="mb-6 px-4 py-2 text-sm">
                 <MapPin className="w-4 h-4 mr-2" />
-                Volusia & Flagler County Experts
+                Serving Volusia & Flagler Counties
               </Badge>
 
               <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6">
@@ -348,11 +348,11 @@ export default function LocalSEOPage() {
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
               <div>
                 <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
-                  Why <span className="gradient-text">Local SEO</span> Matters for Central Florida Businesses
+                  How <span className="gradient-text">Daytona Local SEO</span> Works
                 </h2>
                 <p className="text-lg text-muted-foreground mb-6">
-                  Most Daytona Beach businesses that struggle with local search have the same problem — their website and Google Business Profile are either incomplete or optimized for the wrong signals. When potential customers search for services in Volusia or Flagler County — including{' '}
-                  <Link href="/blog/local-seo-hvac-plumbing-volusia-county" className="text-primary hover:underline">local SEO for contractors in Volusia County</Link> — Local SEO determines whether they find you or your competitors.
+                  Most Daytona Beach businesses that struggle with local search have the same problem: their website and Google Business Profile are either incomplete or built around the wrong signals. Daytona local SEO fixes both, so you show up when someone nearby searches for what you sell. For trades, we cover the specifics in our guide to{' '}
+                  <Link href="/blog/local-seo-hvac-plumbing-volusia-county" className="text-primary hover:underline">local SEO for contractors in Volusia County</Link>.
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-start gap-3">
@@ -360,7 +360,7 @@ export default function LocalSEOPage() {
                     <div>
                       <h4 className="font-semibold text-foreground">Google Map Pack Visibility</h4>
                       <p className="text-muted-foreground text-sm">
-                        Appear in the top 3 local results when customers search &quot;near me&quot; — understanding{' '}
+                        Appear in the top 3 local results when customers search &quot;near me.&quot; Understanding{' '}
                         <Link href="/blog/how-google-local-pack-works-2026" className="text-primary hover:underline">how the Google Local Pack works</Link>{' '}
                         is the foundation of every campaign we run.
                       </p>
@@ -394,22 +394,39 @@ export default function LocalSEOPage() {
 
               <Card className="bg-gradient-to-br from-green-50 to-emerald-50 border-green-200">
                 <CardHeader>
-                  <CardTitle className="text-2xl text-center">Local SEO Impact</CardTitle>
+                  <CardTitle className="text-2xl text-center">What Decides Local Rankings in Daytona</CardTitle>
+                  <CardDescription className="text-center">
+                    Google names three factors in{' '}
+                    <a href="https://support.google.com/business/answer/7091" className="text-primary hover:underline">
+                      its own local ranking guide
+                    </a>
+                    . Here is what each one means on this side of Volusia County.
+                  </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-6">
-                  <div className="text-center">
-                    <div className="text-5xl font-bold text-green-600 mb-2">76%</div>
-                    <p className="text-muted-foreground">of people who search locally visit a business within 24 hours</p>
+                  <div>
+                    <h3 className="text-xl font-bold text-green-600 mb-2">Relevance</h3>
+                    <p className="text-muted-foreground">
+                      How well your profile matches the search. The right category, a full service list, and
+                      pages that name the job. &quot;AC repair in Port Orange&quot; beats &quot;comfort you can trust.&quot;
+                    </p>
                   </div>
                   <Separator />
-                  <div className="text-center">
-                    <div className="text-5xl font-bold text-green-600 mb-2">28%</div>
-                    <p className="text-muted-foreground">of local searches result in a purchase</p>
+                  <div>
+                    <h3 className="text-xl font-bold text-green-600 mb-2">Distance</h3>
+                    <p className="text-muted-foreground">
+                      How far you are from the person searching. A shop on Beach Street and one near LPGA
+                      Boulevard see different results for the same words. You cannot move your building, but
+                      honest town pages help you compete in the regular results further out.
+                    </p>
                   </div>
                   <Separator />
-                  <div className="text-center">
-                    <div className="text-5xl font-bold text-green-600 mb-2">46%</div>
-                    <p className="text-muted-foreground">of all Google searches have local intent</p>
+                  <div>
+                    <h3 className="text-xl font-bold text-green-600 mb-2">Prominence</h3>
+                    <p className="text-muted-foreground">
+                      How well known you are. Google counts links to your site and how many reviews you have,
+                      so steady reviews and real local mentions matter more than a one-time push.
+                    </p>
                   </div>
                 </CardContent>
               </Card>
