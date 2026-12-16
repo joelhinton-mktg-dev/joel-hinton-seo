@@ -63,6 +63,8 @@ Yes, and arguably more than before, but the reason has shifted. AI has not kille
 
 Ready to talk to an SEO company that will show you exactly what's wrong before asking for your business? [Get your free SEO audit →](/lp/free-seo-audit)
 
+Building a shortlist? We compared the [best SEO companies in Daytona Beach](https://aiogrowthseo.com/blog/best-seo-companies-daytona-beach) side by side, ourselves included.
+
 ## Talk to a Daytona SEO company that will be straight with you
 
 We will tell you honestly where you stand, what is realistic, and what we would do, no guaranteed-rankings pitch, no jargon, public pricing. See our [SEO services](https://aiogrowthseo.com/services/search-engine-optimization) or [book a free audit](https://aiogrowthseo.com/contact).
