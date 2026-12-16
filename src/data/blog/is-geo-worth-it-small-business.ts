@@ -137,7 +137,7 @@ We will check whether AI is naming businesses like yours, show you who gets name
   ],
   readingTime: 8,
   seo: {
-    metaTitle: "GEO for Small Business: Is It Worth It? (2026 Guide)",
+    metaTitle: "GEO for Small Business: Is It Worth It?",
     metaDescription: "GEO for small businesses in plain English: what it is, when it is worth paying for, six steps you can do yourself, and how to tell if it is working.",
     keywords: ["geo for small business", "geo for small businesses", "is geo worth it", "geo roi", "generative engine optimization", "ai search"],
     ogImage: "/images/blog/is-geo-worth-it-small-business.jpg",
