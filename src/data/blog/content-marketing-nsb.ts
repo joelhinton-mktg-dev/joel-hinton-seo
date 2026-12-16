@@ -51,7 +51,7 @@ For most, yes, and it is often the highest-return channel available, because it 
 
 ## Get a content plan built for New Smyrna Beach
 
-We will build a content plan around your two audiences and the New Smyrna calendar, so your content earns customers and feeds your rankings at the same time. See our [New Smyrna Beach local SEO](https://aiogrowthseo.com/areas-we-serve/new-smyrna-beach) or [book a free audit](https://aiogrowthseo.com/contact).
+We will build a content plan around your two audiences and the New Smyrna calendar, so your content earns customers and feeds your rankings at the same time. See our [content marketing and digital marketing in New Smyrna Beach](https://aiogrowthseo.com/areas-we-serve/new-smyrna-beach) or [book a free audit](https://aiogrowthseo.com/contact).
 `,
   author: 'Joel Hinton',
   publishDate: '2026-10-02T10:00:00Z',

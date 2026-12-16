@@ -33,30 +33,70 @@ Being early matters twice here. Holly Hill's low competition means fundamentals 
 
 export const newSmyrnaBeachLocalContent: LocalContentSection[] = [
   {
-    heading: 'Local SEO Services in New Smyrna Beach, Florida',
-    body: `New Smyrna Beach runs on two economies at once, and your search strategy has to know which one feeds you. There's the visitor economy — Flagler Avenue's surf shops, the restaurants, the fishing charters, the vacation rentals — where the customer is typing "near me" from a phone on the beach. And there's the local economy on Canal Street and beyond: the med spas, law offices, home services, and boutiques serving the people who live here year-round. Those are different searches, different competitors, and different [local SEO](/services/local-seo) playbooks. Most NSB businesses get generic treatment aimed at neither.`,
+    heading: 'Digital Marketing for New Smyrna Beach Businesses',
+    body: `Digital marketing for New Smyrna Beach works when it starts with one question: are your customers visiting, or do they live here? AIO Growth SEO is based up the road in Daytona Beach. We help New Smyrna businesses get found through local SEO, content marketing, Google Business Profile work, and AI search visibility. Plans are month to month, and prices are published.
+
+The town runs on two economies. On Flagler Avenue, the surf shops, restaurants, charters, and vacation rentals need people who are searching from a phone, often the same day. On Canal Street and the mainland, the med spas, law offices, home services, and boutiques need residents who compare a few options before they call. Those are different searches and different competitors, so they need different plans. A single generic plan ends up aimed at neither.`,
+  },
+  {
+    heading: 'What Digital Marketing Services Do You Get?',
+    body: `Every plan is built from the same parts. What changes is the order and how much of each you need.
+
+Google Business Profile: the right categories, every service listed, current hours, fresh photos, and replies to reviews. For visitor-facing businesses this usually comes first, because the map is where a hungry family on the beach makes the decision.
+
+[Local SEO](/services/local-seo): service pages, matching listings, and technical fixes, so you show up for searches like "water heater repair New Smyrna" as well as your own name.
+
+Content marketing: pages and posts that answer what your customers ask before they buy. More on that below.
+
+[AI search visibility](/services/geo-optimization): checking what ChatGPT, Perplexity, and Google AI Overviews say when someone asks for a business like yours, then improving the pages, profiles, and listings they read.
+
+[Local lead generation](/services/local-lead-generation): turning that attention into calls and bookings you can count.`,
   },
   {
     heading: 'Flagler Avenue vs. Canal Street: Two Different Search Games',
-    body: `A charter captain and an estate attorney both "do SEO," but the captain lives or dies on Google Business Profile photos, review recency, and ranking for high-intent visitor searches that spike Friday to Sunday. The attorney needs authority (content, citations, consistency) to win searches people sit on for weeks. We build for the business you actually run. For the visitor-facing crowd, seasonality is the whole game: spring break, summer families, snowbird season, and event weekends each pull different searches, and the businesses that rank for them prepped their profiles and pages a month before the wave, not during it. Our guide to [marketing a New Smyrna Beach business through the seasons](/blog/new-smyrna-beach-seasonal-marketing) lays out the demand calendar season by season.`,
+    body: `A charter captain and an estate attorney both "do SEO," but the captain depends on Google Business Profile photos, recent reviews, and weekend visitor searches. The attorney needs depth, such as clear service pages, consistent listings, and proof, to win a search people think about for weeks.
+
+For visitor-facing businesses, timing matters as much as content. Spring break, summer families, snowbird season, and event weekends each bring different searches. Update your profile and pages about a month before each wave, not during it. Our guide to [marketing a New Smyrna Beach business through the seasons](/blog/new-smyrna-beach-seasonal-marketing) lays out the calendar.`,
   },
   {
-    heading: 'The AI-Search Angle Nobody Here Is Playing',
-    body: `Ask ChatGPT for "the best seafood on Flagler Avenue" or "a good plumber in New Smyrna" and it answers — by citing businesses whose information is structured well enough to trust. That's [GEO optimization](/services/geo-optimization), and almost nobody in Volusia County has done it. We build it into every plan because AI-driven queries are already showing up in our own search data for this exact market.`,
+    heading: 'Content Marketing in New Smyrna Beach',
+    body: `Content marketing in New Smyrna Beach means writing for both audiences on purpose. Visitors want fast answers: where to park near Flagler Avenue, whether you take walk-ins, what to do when it rains. Residents want reasons to trust you: how salt air wears on an AC unit, what a first visit costs, what to do before a storm.
+
+A good first set of content is small. Start with one page for each service you sell, one page that answers your five most common phone questions, and one seasonal page published ahead of your busiest stretch. Add new photos of real work every month. After that, let the questions customers ask decide what to write next.
+
+Useful pages keep working after you publish them, which is why content is often the best place for a small budget to start. Our full guide to [content marketing for New Smyrna Beach businesses](/blog/content-marketing-new-smyrna-beach) has examples for both audiences.`,
   },
   {
-    heading: 'Who We Work With in NSB',
-    body: `Restaurants and bars that need to own both the tourist search and the local regular. Home services covering the beachside's salt-air-battered AC units and the mainland's newer subdivisions. Medical, dental, and professional practices on the 44 corridor. Boutiques and galleries that want foot traffic from people already walking Flagler. If that's you, our [Daytona map pack guide](/blog/how-to-rank-daytona-beach-map-pack) shows the exact mechanics we use — NSB's map pack works the same way with less competition.`,
-  },
-  {
-    heading: 'What Local SEO Costs in New Smyrna Beach',
+    heading: 'Affordable Digital Marketing in New Smyrna Beach: What It Costs',
     body: localSeoPublishedPricingBody(
       "New Smyrna Beach isn't Daytona Beach. The market is smaller, competition is lower, and you do not need a national agency retainer to win local search here. A focused campaign covers the fundamentals that actually move rankings: a fully optimized Google Business Profile, consistent citations, steady review generation, and location-specific content. We price for the actual size of this market, not a national rate card."
     ),
   },
   {
-    heading: 'A Local Team, Not a Landing Page',
-    body: `We're based up the road in Daytona Beach and serve the whole coast, from [Port Orange](/areas-we-serve/port-orange) down through NSB. Month-to-month, no long-term contracts, and you'll always know what we did and what it moved.`,
+    heading: 'How to Keep Digital Marketing Affordable',
+    body: `Affordable should mean you pay for work that matters, not that you pay for very little work. If money is tight, spend it in this order.
+
+First, do the free jobs yourself. Claim your Google Business Profile, correct your hours, add ten real photos, and ask every happy customer for a review. Second, fix the pages you already have before paying for new ones. Third, pay for one channel done well instead of four done halfway. Fourth, add ads once the page they point to turns visitors into calls.
+
+Be careful with very cheap monthly packages. Ask exactly what gets done each month and ask to see an example. If the answer is a report and a few automated posts, you are paying for paperwork.`,
+  },
+  {
+    heading: 'How to Compare Digital Marketing Agencies in New Smyrna Beach',
+    body: `You have real choices here: local web shops, social media specialists, freelancers, and agencies from Daytona Beach and Orlando. They are good at different things, so match the agency to the job. If you mostly need a new website, hire a web designer. If you mostly need daily Instagram posts, hire a social media manager. If you need to be found when people search or ask an AI tool, hire someone whose main work is search.
+
+Then ask each one the same five questions. What will you do in the first 30 days? Who does the work? How will you report calls and bookings, not just traffic? Do I keep my website, profile, and accounts if I leave? Is there a long contract? Our guide on [how to choose a marketing agency](/blog/choose-marketing-agency-daytona-beach) covers what good answers sound like.`,
+  },
+  {
+    heading: 'Showing Up in AI Answers',
+    body: `Ask ChatGPT for "the best seafood on Flagler Avenue" or "a good plumber in New Smyrna" and it names businesses. The names come from what the tool can read and check: profiles, reviews, listings, and pages that state the facts plainly. [GEO optimization](/services/geo-optimization) is the work of making those facts easy to find and consistent everywhere.
+
+You can test this today for free. Ask three AI tools the question your best customer would ask, and write down who gets named. If it is not you, look at which websites the answer cites. That is your to-do list.`,
+  },
+  {
+    heading: 'Who We Work With in NSB',
+    body: `Restaurants and bars that need both the visitor search and the local regular. Home services covering salt-air AC units on the beachside and newer subdivisions on the mainland. Medical, dental, and professional practices along State Road 44. Boutiques and galleries that want foot traffic from people already walking Flagler Avenue or Canal Street. If that is you, our [map pack guide](/blog/how-to-rank-daytona-beach-map-pack) shows the mechanics we use, and they work the same way here.
+
+We serve the whole coast, from [Port Orange](/areas-we-serve/port-orange) down through New Smyrna and Edgewater. There are no long-term contracts, and you will always know what we did and what it moved.`,
   },
 ];
 
