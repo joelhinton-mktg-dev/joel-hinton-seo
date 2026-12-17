@@ -23,9 +23,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: 'Daytona Beach SEO & GEO Company',
-  description: 'Daytona Beach SEO company for Volusia and Flagler service businesses. Local SEO, AI search visibility, and lead generation. Month-to-month, no contracts.',
-  keywords: ['Daytona Beach SEO company', 'Daytona Beach SEO', 'Central Florida SEO', 'Volusia County digital marketing', 'Flagler County SEO', 'local SEO', 'psychology-driven marketing'],
+  title: 'Daytona Beach SEO & AI Search | AIO Growth SEO',
+  description: 'Daytona Beach SEO for Volusia and Flagler service businesses. Show up in Google, the map pack, and AI answers. Month-to-month, no contracts.',
+  keywords: ['Daytona Beach SEO', 'Daytona Beach search engine optimization', 'Central Florida SEO', 'Volusia County digital marketing', 'Flagler County SEO', 'local SEO', 'psychology-driven marketing'],
   robots: {
     index: true,
     follow: true,
@@ -34,8 +34,8 @@ export const metadata: Metadata = {
     canonical: 'https://aiogrowthseo.com',
   },
   openGraph: {
-    title: 'Daytona Beach SEO Company',
-    description: 'Your Daytona Beach SEO company for Volusia and Flagler Counties. Local SEO, GEO optimization, lead generation, and measurable growth.',
+    title: 'Daytona Beach SEO & AI Search | AIO Growth SEO',
+    description: 'Daytona Beach SEO for Volusia and Flagler Counties. Local SEO, GEO optimization, lead generation, and measurable growth.',
     type: 'website',
     url: 'https://aiogrowthseo.com',
   },
@@ -120,12 +120,89 @@ export default function HomePage() {
         <ServicesSection />
       </section>
 
+      {/* Daytona Beach SEO: head-term section, owner of "daytona beach seo" */}
+      <section id="daytona-beach-seo" className="py-24 bg-background">
+        <div className="container mx-auto px-6 max-w-4xl">
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">
+            <span className="text-foreground">What </span>
+            <span className="gradient-text">Daytona Beach SEO</span>
+            <span className="text-foreground"> Involves</span>
+          </h2>
+          <div className="space-y-5 text-lg text-muted-foreground leading-relaxed">
+            <p>
+              Daytona Beach SEO is the work of getting a local business found when people nearby search
+              for what it sells. That means three places at once: the Google map pack, the regular
+              results below it, and the answers people now read in ChatGPT, Perplexity, and Google&apos;s
+              AI Overviews. All three read many of the same things, so we treat them as one job.
+            </p>
+            <p>
+              This market has its own habits. Beachside restaurants, hotels, and shops live on visitor
+              searches that jump around Speedweeks, Bike Week, spring break, and Biketoberfest. A plumber
+              or dentist on the mainland depends on residents who search all year. Good search engine
+              optimization in Daytona Beach starts by working out which of those two customers pays your
+              bills.
+            </p>
+          </div>
+
+          <h3 className="text-2xl font-bold mt-12 mb-4">What does SEO actually do for a local business?</h3>
+          <ul className="space-y-4 text-lg text-muted-foreground">
+            <li className="flex items-start gap-3">
+              <CheckCircle className="w-5 h-5 text-primary mt-1.5 flex-shrink-0" />
+              <span><strong className="text-foreground">Google Business Profile.</strong> Categories, services, hours, photos, and reviews, so you can compete for the map pack.</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <CheckCircle className="w-5 h-5 text-primary mt-1.5 flex-shrink-0" />
+              <span><strong className="text-foreground">Service and town pages.</strong> One clear page for each thing you sell and each place you truly serve.</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <CheckCircle className="w-5 h-5 text-primary mt-1.5 flex-shrink-0" />
+              <span><strong className="text-foreground">Technical fixes.</strong> A site that loads fast on a phone and that search engines can read without guessing.</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <CheckCircle className="w-5 h-5 text-primary mt-1.5 flex-shrink-0" />
+              <span><strong className="text-foreground">Outside proof.</strong> Matching listings, local mentions, and a steady flow of real reviews.</span>
+            </li>
+            <li className="flex items-start gap-3">
+              <CheckCircle className="w-5 h-5 text-primary mt-1.5 flex-shrink-0" />
+              <span><strong className="text-foreground">AI visibility.</strong> Checking what AI tools say when someone asks who to hire, then fixing what they read.</span>
+            </li>
+          </ul>
+          <p className="text-lg text-muted-foreground leading-relaxed mt-6">
+            For the full job list, read{' '}
+            <Link href="/blog/what-does-an-seo-company-do" className="text-primary underline hover:text-primary/80">
+              what an SEO company does
+            </Link>
+            .
+          </p>
+
+          <h3 className="text-2xl font-bold mt-12 mb-4">How much should you expect to pay for SEO in Daytona Beach?</h3>
+          <p className="text-lg text-muted-foreground leading-relaxed">
+            It depends on how many services you sell, how many towns you need to cover, and the shape your
+            site is in today. We publish our prices, and we explain what moves the number in our guide to{' '}
+            <Link href="/blog/how-much-does-local-seo-cost-daytona-beach" className="text-primary underline hover:text-primary/80">
+              what local SEO costs in Daytona Beach
+            </Link>
+            .
+          </p>
+
+          <h3 className="text-2xl font-bold mt-12 mb-4">How do you choose who does it?</h3>
+          <p className="text-lg text-muted-foreground leading-relaxed">
+            Ask what gets done each month, how it is measured, and who owns the accounts if you leave. If
+            you are still building a list, we put the local options side by side, ourselves included, in an{' '}
+            <Link href="/blog/best-seo-companies-daytona-beach" className="text-primary underline hover:text-primary/80">
+              honest comparison of Daytona Beach SEO companies
+            </Link>
+            .
+          </p>
+        </div>
+      </section>
+
       {/* Industries Section */}
       <section id="industries" className="py-24 bg-white">
         <div className="container mx-auto px-6">
           <div className="text-center mb-16">
             <Badge className="mb-4 bg-primary/10 text-primary border-primary/20">
-              Industry Expertise
+              Industries We Know
             </Badge>
             <h2 className="text-4xl md:text-5xl font-bold mb-6">
               <span className="text-foreground">SEO for </span>
@@ -182,7 +259,7 @@ export default function HomePage() {
             <div>
               <Badge className="mb-4 bg-primary/10 text-primary border-primary/20">
                 <MapPin className="w-4 h-4 mr-2" />
-                Local Market Expertise
+                Local Market Knowledge
               </Badge>
               <h2 className="text-4xl md:text-5xl font-bold mb-6">
                 <span className="text-foreground">Serving </span>
@@ -208,7 +285,7 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="w-5 h-5 text-primary" />
-                  <span className="text-muted-foreground">Tourism & seasonal optimization expertise</span>
+                  <span className="text-muted-foreground">Tourism and seasonal search planning</span>
                 </div>
                 <div className="flex items-center gap-3">
                   <CheckCircle className="w-5 h-5 text-primary" />

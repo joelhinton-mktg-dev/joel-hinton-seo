@@ -54,7 +54,7 @@ export const locations: Location[] = [
     slug: 'daytona-beach',
     city: 'Daytona Beach',
     region: 'Volusia County',
-    tagline: 'NASCAR Culture & Motorsports Expert',
+    tagline: 'NASCAR Culture & Motorsports Town',
     description: 'Born and raised in Daytona Beach, I understand the unique psychology that drives our community - from NASCAR Nation to beach tourism, from snowbird seasons to Bike Week crowds.',
     isHomeBase: true,
     features: ['NASCAR Culture', 'Beach Tourism', 'Motorsports Events', 'Snowbird Season'],
@@ -63,23 +63,22 @@ export const locations: Location[] = [
     nearbyAreas: ['Ormond Beach', 'Port Orange', 'South Daytona', 'Holly Hill'],
     coordinates: { latitude: '29.2108', longitude: '-81.0228' },
     seo: {
-      metaTitle: 'Local SEO Services in Daytona Beach, Florida',
-      metaDescription: 'We help Daytona Beach contractors, clinics, and service businesses get found first in local search. Home field advantage — we know this market.',
-      keywords: ['Daytona Beach digital marketing', 'NASCAR marketing', 'motorsports tourism', 'beach lifestyle marketing', 'Daytona SEO']
+      metaTitle: 'Daytona Beach, FL: Areas & Businesses We Serve',
+      metaDescription: 'The Daytona Beach neighborhoods and businesses we work with, from beachside to LPGA, and how visitor and resident searches differ in each part of town.',
+      keywords: ['Daytona Beach service area', 'Daytona Beach neighborhoods', 'Daytona Beach business marketing', 'motorsports tourism']
     },
     uniqueSellingPoints: [
-      { title: 'NASCAR Culture Expertise', description: 'Deep understanding of motorsports tourism and race-week marketing psychology.' },
+      { title: 'NASCAR Culture Knowledge', description: 'Deep understanding of motorsports tourism and race-week marketing psychology.' },
       { title: 'Beach Tourism Marketing', description: 'Seasonal strategies for snowbirds, spring breakers, and year-round visitors.' },
       { title: 'Home Base Advantage', description: 'Same-day meetings, fastest response times, and deep community connections.' }
     ],
-    heroHeadline: 'Daytona Beach SEO Company',
-    heroTagline: 'for Local Service Businesses',
-    dateModified: '2026-11-26T10:00:00Z',
-    // The first three entries match the default FAQs LocationPage renders when none are set.
+    heroHeadline: 'Helping Daytona Beach Businesses Get Found,',
+    heroTagline: 'From Beachside to LPGA',
+    dateModified: '2026-12-16T10:00:00Z',
     faqs: [
       {
         question: 'Do you specialize in Daytona Beach marketing?',
-        answer: 'Yes! We have deep expertise in Daytona Beach and Volusia County. We understand the local market, demographics, and what drives business success in this area.',
+        answer: 'Yes. Daytona Beach is our home base, and we work across Volusia County. We plan around how each part of town searches, from beachside visitors to mainland residents.',
       },
       {
         question: 'What industries do you serve in Daytona Beach?',
@@ -87,7 +86,7 @@ export const locations: Location[] = [
       },
       {
         question: 'How quickly can I see results?',
-        answer: 'For [local SEO](/services/local-seo) in Daytona Beach, most clients see improvements within 30-90 days. Paid advertising can generate leads within days. We provide clear timelines based on your specific goals.',
+        answer: 'For [local SEO](/services/local-seo) in Daytona Beach, we are seeing page one in 45 to 60 days, with many terms in the top 30. Results are measured, never promised, and competitive searches take longer.',
       },
       {
         question: 'Is SEO still relevant in 2026?',
@@ -250,38 +249,50 @@ export const locations: Location[] = [
     city: 'New Smyrna Beach',
     region: 'Volusia County',
     tagline: 'Surf Culture & Beach Lifestyle',
-    description: 'New Smyrna Beach has a unique laid-back surf culture and artistic community. Our marketing captures the beach lifestyle that attracts visitors and residents alike.',
+    description: 'Digital marketing for New Smyrna Beach businesses that need to reach two crowds: visitors searching from the beach and residents who live here all year. Local SEO, content marketing, and AI search visibility, month to month.',
     features: ['Surf Culture', 'Arts Community', 'Beach Tourism', 'Historic Downtown'],
     services: ['Local SEO', 'Tourism Marketing', 'Restaurant Marketing', 'Event Promotion'],
     neighborhoods: ['Coronado Beach', 'Canal Street', 'Venetian Bay', 'Sugar Mill Ruins'],
     nearbyAreas: ['Edgewater', 'Port Orange', 'Oak Hill'],
     coordinates: { latitude: '29.0258', longitude: '-80.9270' },
     seo: {
-      metaTitle: 'Local SEO Services in New Smyrna Beach, Florida',
-      metaDescription: 'Affordable local SEO and content marketing for New Smyrna Beach businesses. We help restaurants, home services, and professional practices rank in local search and get cited in AI answers.',
-      keywords: ['New Smyrna Beach marketing', 'NSB SEO', 'surf culture marketing', 'beach lifestyle marketing']
+      metaTitle: 'Digital Marketing in New Smyrna Beach, FL',
+      metaDescription: 'Affordable digital marketing in New Smyrna Beach: local SEO, content marketing, and AI search for restaurants, home services, and practices. Month to month.',
+      keywords: ['digital marketing New Smyrna Beach', 'digital marketing agency New Smyrna Beach', 'affordable digital marketing New Smyrna Beach', 'content marketing New Smyrna Beach', 'NSB SEO']
     },
-    heroHeadline: 'Local SEO & Digital Marketing',
+    heroHeadline: 'Digital Marketing & Local SEO',
     heroTagline: 'for New Smyrna Beach Businesses',
-    dateModified: '2026-11-07T10:00:00Z',
+    dateModified: '2026-12-16T10:00:00Z',
     faqs: [
       {
-        question: 'Do you specialize in New Smyrna Beach marketing?',
-        answer: 'Yes — we serve the entire Volusia and Flagler coast from our base in Daytona Beach. NSB is distinct enough from Daytona that it needs its own approach: the visitor economy on Flagler Avenue runs on different search patterns than the year-round market on Canal Street and the 44 corridor. We build for both.',
+        question: 'Do you work with businesses in New Smyrna Beach?',
+        answer: 'Yes. We serve the whole Volusia and Flagler coast from our base in Daytona Beach. New Smyrna gets its own plan, because the visitor searches around Flagler Avenue behave differently from the year-round market on Canal Street and State Road 44.',
+      },
+      {
+        question: 'How much does digital marketing cost for a small business in New Smyrna Beach?',
+        answer: 'It depends on how many services you sell, how many towns you cover, and how much of the foundation is already done. Our monthly plans and setup prices are published on our [pricing page](/pricing), so you can see the number before you talk to us.',
+      },
+      {
+        question: 'What does a digital marketing agency do for a small business?',
+        answer: 'It handles the work that gets you found and contacted: your Google Business Profile, your website pages, your reviews and listings, your content, and the tracking that shows which of those led to calls. Some agencies focus on ads, social media, or web design instead, so ask what most of the monthly hours go toward.',
+      },
+      {
+        question: 'Can I do digital marketing with no money?',
+        answer: 'You can start with none. Claim your Google Business Profile, keep your hours right, add real photos, ask for reviews, and answer common customer questions on your website. Paying for help makes sense when you run out of time or your results level off.',
       },
       {
         question: 'What industries do you serve in New Smyrna Beach?',
-        answer: 'Restaurants and hospitality, home services (HVAC, plumbing, roofing), medical and dental practices, real estate, surf and beach retail, and professional services. If you serve customers in NSB and want to show up when they search, we can help.',
+        answer: 'Restaurants and hospitality, home services such as HVAC, plumbing, and roofing, medical and dental practices, real estate, surf and beach retail, and professional services.',
       },
       {
         question: 'How quickly can I see results?',
-        answer: 'Most NSB businesses see meaningful Google Business Profile movement in 30–60 days and map pack improvements within 90 days. The lower competition here compared to Daytona Beach means fundamentals move faster. Blog and content results take 3–6 months to compound.',
+        answer: 'Across our work we are seeing page one in 45 to 60 days, with many terms in the top 30. Results are measured, never promised. Profile fixes tend to show up before new content does.',
       },
     ],
     uniqueSellingPoints: [
       { title: 'Surf Culture Marketing', description: 'Authentic marketing for the surf and beach lifestyle community.' },
       { title: 'Arts & Culture Focus', description: 'Connecting with the creative community and art scene.' },
-      { title: 'Tourism Expertise', description: 'Seasonal marketing for beach tourism and vacation rentals.' }
+      { title: 'Tourism Know-How', description: 'Seasonal marketing for beach tourism and vacation rentals.' }
     ],
     localContent: newSmyrnaBeachLocalContent,
   },
