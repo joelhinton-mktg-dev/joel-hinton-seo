@@ -48,13 +48,15 @@ Moving's remaining numbers: 23.1% of its 52 profiles carry no additional categor
 Only 18.2% run on a single category and just 3.3% are missing hours. The hole is websites: 28.9% have none, right before the first heat waves turn "AC repair near me" into the highest-intent search in the county. The review divide is also the starkest here: full profiles average 320 reviews, bare ones 36.
 HVAC's full count: 121 profiles, 8.3% unclaimed. The depth at the top of this trade is the deepest in the study: 60 of the 121 profiles carry three or more additional categories, and the most used ones are real services, "HVAC contractor" on 55 profiles, "Heating contractor" on 51, "Air conditioning contractor" on 43, and "Air conditioning repair service" on 36. One honest exception to the study's pattern: on ratings alone, HVAC's bare profiles edge its full ones, 4.71 stars against 4.66, the same flip we found in roofing. Reviews are where the divide lives here, and it is not close.
 
+![843 Volusia County businesses scanned, by trade](/images/blog/volusia-spring-readiness-by-trade-infographic.jpg)
+
 ## The finding that ties the six trades together
 
 In every one of these six trades, listings with additional categories average three to nine times the reviews of bare listings. HVAC 320 against 36. Lawn 89 against 10. Pest 283 against 87. Pool 44 against 14. Pressure washing 54 against 16. Moving 166 against 46.
 
 That pattern did not hold in roofing, where bare profiles averaged slightly more reviews than full ones. Roofing was the exception. In the spring trades, the basics and the reputation move together. The shops that filled in their profiles are the same shops collecting reviews by the hundreds, and the bare half of each market is close to invisible.
 
-We are not claiming categories cause reviews.One more count ties the trades together. Add up every profile in all six trades carrying "Service establishment" as a category and the total is 320 of 843. More than a third of the spring market is described to Google, and to every AI answer built on Google data, by a label that names no service anyone searches for. It is the single most common additional category in four of the six trades.
+One more count ties the trades together. Add up every profile in all six trades carrying "Service establishment" as a category and the total is 320 of 843. More than a third of the spring market is described to Google, and to every AI answer built on Google data, by a label that names no service anyone searches for. It is the single most common additional category in four of the six trades.
 
 We are not claiming categories cause reviews. We are saying the businesses that treat their public record as a real asset tend to do all of it, and the ones that do none of it get found for almost nothing. Spring does not care which half you are in. Your customers will just call the half they can find.
 
@@ -64,7 +66,7 @@ These profiles are no longer just for Google Maps. They are the source data for 
 
 A 53-review business won that answer while a third of its competitors have no website and one in seven has never claimed the profile the answer is built from. That is the opportunity sitting in this data. If you want the mechanics, our [Google Business Profile guide](https://aiogrowthseo.com/blog/google-business-profile-optimization-daytona) walks through every field, and [how to show up in AI answers](https://aiogrowthseo.com/blog/how-to-get-recommended-by-ai) covers the recommendation side.
 
-## What to do before spring## The questions homeowners are already asking
+## The questions homeowners are already asking
 
 While these profiles sit unfinished, the demand side is not waiting. When we checked the searches behind these six trades, the questions Google pairs with them are the questions of people about to spend money. Pool service searchers ask what the going rate is and how often a pool tech should come out. Lawn care searchers ask what the average charge is. Pest control searchers ask what a good monthly price is and whether the service is worth it. Pressure washing searchers ask what a fair price is and what time of year to book. AC searchers ask what repairs should cost. Moving searchers ask what movers typically charge and what the red flags are.
 
@@ -73,7 +75,7 @@ The timing is the uncomfortable part. Those questions do not spread evenly acros
 
 ## What to do before spring
 
-Claim your profile. Add every category that honestly matches your work. Replace "Service establishment" with a real service. Link a website, or build the first one before you spend anything on ads. Set your hours. Then keep reviews coming and answer every one. Set your hours. Then keep reviews coming and answer every one.
+Claim your profile. Add every category that honestly matches your work. Replace "Service establishment" with a real service. Link a website, or build the first one before you spend anything on ads. Set your hours. Then keep reviews coming and answer every one.
 
 A few of those fixes deserve one more line each, because the study shows exactly where each trade stands on them. Categories: add the services your crews actually run, the way the fuller profiles in this study already do, pool repair alongside pool cleaning, gutter cleaning alongside pressure washing, piano moving and storage alongside general moving, duct cleaning alongside HVAC. Websites: lawn care is the warning here, with nearly half the trade linking nowhere; a single page with a phone number and a service list beats a dead end. Hours: roughly one profile in twelve across the study lists none, and spring customers plan around schedules. Reviews: the trades where full profiles average three to nine times the reviews are the trades where somebody on the team asks for the review as part of the job, every job.
 
@@ -96,12 +98,15 @@ Method note: DataForSEO Business Listings Search, one category per trade, 40 km 
   category: 'Local SEO',
   tags: ["Google Business Profile", "Volusia County", "home services", "local SEO", "spring readiness"],
   featuredImage: '/images/blog/volusia-spring-readiness-scan.jpg',
+  imagePlaceholders: [
+    { id: 'by-trade-chart', alt: '843 Volusia County businesses scanned, by trade', width: 1200, height: 675, src: '/images/blog/volusia-spring-readiness-by-trade-infographic.jpg' }
+  ],
   faqs: [
     { question: "How many Volusia County businesses did the spring readiness scan cover?", answer: "843 Google Business Profiles across six trades: pool service, lawn care, pest control, pressure washing, moving, and HVAC, all within 40 kilometers of Daytona Beach." },
     { question: "Which trade is least ready for spring?", answer: "Pool service. 46.4% run on a single category, 14.5% have never claimed their profile, the worst rate in the study, and 35.5% have no website." },
     { question: "Which trade had the worst website gap?", answer: "Lawn care, the biggest market we scanned at 238 listings: 48.7% have no website at all, the single worst statistic in the study." },
     { question: "Do complete profiles have more reviews?", answer: "In all six spring trades, yes. Listings with additional categories average three to nine times the reviews of bare listings. HVAC is the starkest: 320 reviews on average for full profiles against 36 for bare ones." },
-    { question: "What should a business fix before spring?", answer: "Claim your profile, add every category that honestly matches your work, replace Service establishment with a real service, link a website, set your hours, and keep reviews coming and answered." },{ question: "What should a business fix before spring?", answer: "Claim your profile, add every category that honestly matches your work, replace Service establishment with a real service, link a website, set your hours, and keep reviews coming and answered." },
+    { question: "What should a business fix before spring?", answer: "Claim your profile, add every category that honestly matches your work, replace Service establishment with a real service, link a website, set your hours, and keep reviews coming and answered." },
     { question: "How many profiles in the study carry Service establishment as a category?", answer: "320 of the 843 profiles across the six trades. It is the single most common additional category in four of the six trades, and it names no service anyone searches for." },
     { question: "Which trades had the deepest profile setups?", answer: "HVAC. 60 of its 121 profiles carry three or more additional categories, and its most used additions are real services like air conditioning repair. Pressure washing was next, with the second lowest single-category rate at 21.1%." },
   ],

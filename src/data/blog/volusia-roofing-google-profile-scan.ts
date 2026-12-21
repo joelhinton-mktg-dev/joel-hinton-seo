@@ -36,13 +36,14 @@ That dead end matters more than it used to, because the profile is no longer the
 **7% list no work hours.** And 27 profiles carry "Service establishment" as a category, which the Whitespark research flags as a negative signal. It tells Google nothing about what the business actually does.
 Two details inside that last number deserve their own lines. The 14 profiles with no hours are not a rounding error in a county where roofing demand arrives with storm season. A listing with no hours reads as a business that might not be operating, and both Google and the AI answers built on its data treat silence as a weak signal. And the 27 profiles carrying "Service establishment" have a stranger problem: it is the single most common additional category in this entire market, tied with nothing, ahead of every real service a roofer sells. More Volusia roofers chose a label that describes no work at all than chose gutters, siding, or waterproofing. It reads like a default somebody accepted during setup and never revisited, which is exactly the kind of thing a ten minute audit catches.
 
+![Volusia County roofing profiles: what is missing](/images/blog/volusia-roofing-profile-gaps-infographic.jpg)
+
 ## The part we did not expect
 
 We assumed the profiles with full category setups would also be the ones with the most reviews. In roofing, that is not what the data says.
 
 Profiles with additional categories average 4.70 stars and 37 reviews. Profiles without them average 4.51 stars and 42 reviews. The bare profiles hold slightly more reviews, at a slightly lower rating.
 
-We report that because it is what we found, and it matters for how you read the rest of this.
 There is a second wrinkle in the same table. The full profiles do not just differ on reviews. They also rate higher: 4.70 stars on average against 4.51 for the bare ones. So the complete half of the market holds slightly fewer reviews and noticeably better ones. One reading of that is matching. A homeowner who finds a roofer through a specific search, gutters, waterproofing, a skylight, gets the crew that actually does that work, and the job they imagined is the job that happens. Mismatched jobs are where bad reviews are born. Categories are, among other things, a way of being found by the people most likely to be happy with you.
 
 We report that because it is what we found, and it matters for how you read the rest of this. Categories are not a review magnet. What categories do is make a business eligible. A category you do not list is a search you cannot show up for. The roofer listed only as "Roofing contractor" does not appear when Google is building the answer for gutter work, waterproofing, or siding, even if the crew does all three every week.
@@ -92,7 +93,7 @@ Start with the free fixes, in this order:
 
 Then keep it alive: recent reviews answered, job photos added as the work happens. That ongoing work is what our [local SEO service](https://aiogrowthseo.com/services/local-seo) and [GEO optimization](https://aiogrowthseo.com/services/geo-optimization) are built around for [Daytona Beach](https://aiogrowthseo.com/areas-we-serve/daytona-beach) and the rest of Volusia County, and it is the same pattern we run for [home service companies](https://aiogrowthseo.com/industries/home-services) generally.
 
-## We run this scan free## The fix, field by field## What a finished roofing profile looks like
+## What a finished roofing profile looks like
 
 It is worth describing the other end of the scale, because 29 profiles in this county already live there. A finished profile in this market starts with "Roofing contractor" as the primary category and then keeps going: gutter service, siding, waterproofing, gutter cleaning, the actual second and third trades the crew runs. Across the 83 profiles that added anything at all, those are the additions that show up again and again, along with general contractor and construction company labels from the firms that build as well as roof.
 
@@ -158,19 +159,22 @@ The scan behind this article takes us minutes, and we run the same version for a
 
 We ran the same scan on six spring trades in December, pool service, lawn care, pest control, pressure washing, moving, and HVAC, 843 businesses in total. The pattern there was different, and in some ways worse. That study is here: [Spring Readiness in Volusia County](https://aiogrowthseo.com/blog/volusia-spring-readiness-scan).
 
-Method note: DataForSEO Business Listings Search, category roofing_contractor, 40 km radius around Daytona Beach, December 3, 2026. Reviews and ratings are used as the visibility proxy, the same approach as the Whitespark study. Aggregate statistics only; no individual business is scored in public.Aggregate statistics only; no individual business is scored in public. Category counts reflect the profiles as listed that week: 116 with no additional categories, 43 with one, 11 with two, and 29 with three or more. Ratings and review counts are the figures the profiles displayed at the time of the pull.`,
+Method note: DataForSEO Business Listings Search, category roofing_contractor, 40 km radius around Daytona Beach, December 3, 2026. Reviews and ratings are used as the visibility proxy, the same approach as the Whitespark study. Aggregate statistics only; no individual business is scored in public. Category counts reflect the profiles as listed that week: 116 with no additional categories, 43 with one, 11 with two, and 29 with three or more. Ratings and review counts are the figures the profiles displayed at the time of the pull.`,
   author: 'Joel Hinton',
   publishDate: '2026-12-21T10:00:00Z',
   lastModified: '2026-12-21T16:00:00Z',
   category: 'Local SEO',
   tags: ["Google Business Profile", "roofing", "Volusia County", "local SEO", "Daytona Beach"],
   featuredImage: '/images/blog/volusia-roofing-google-profile-scan.jpg',
+  imagePlaceholders: [
+    { id: 'gaps-chart', alt: 'Volusia County roofing profiles: what is missing', width: 1200, height: 675, src: '/images/blog/volusia-roofing-profile-gaps-infographic.jpg' }
+  ],
   faqs: [
     { question: "How many roofing companies are on Google in Volusia County?", answer: "We found 199 roofing Google Business Profiles within 40 kilometers of Daytona Beach in December 2026." },
     { question: "What percentage of Volusia roofers list no additional categories?", answer: "58.3%, which is 116 of 199 profiles running on a single category. The national number in the Whitespark study was 40%." },
     { question: "Do additional categories get a roofer more reviews?", answer: "Not in this data. Profiles with additional categories average 37 reviews, and profiles without them average 42, at a slightly lower rating. Categories decide which searches a business is eligible to show up for, not how many reviews it collects." },
     { question: "How many Volusia roofing profiles have never been claimed?", answer: "13.6%, or 27 of 199. An unclaimed profile cannot respond to reviews, fix wrong information, or add anything to the listing." },
-    { question: "What should a roofer fix first?", answer: "Claim the profile, add every additional category that honestly matches your work, remove Service establishment if it is listed, link a website, and fill in your hours." },{ question: "What should a roofer fix first?", answer: "Claim the profile, add every additional category that honestly matches your work, remove Service establishment if it is listed, link a website, and fill in your hours." },
+    { question: "What should a roofer fix first?", answer: "Claim the profile, add every additional category that honestly matches your work, remove Service establishment if it is listed, link a website, and fill in your hours." },
     { question: "How do I find my company's Google Business Profile?", answer: "Search your company name on Google Maps or in the Google Business Profile manager. If a listing exists, it will offer an option to claim or request ownership of it. If nothing exists, you can create the profile from the same manager, under a Google account the business controls." },
     { question: "How do homeowners check if a roofing company is legit online?", answer: "They look for the same record this study counted: a claimed profile with consistent information, a license number on a real website, a review history the business responds to, and photos of actual work. A bare or unclaimed profile fails that check before the first phone call." },
     { question: "Does it cost anything to claim or complete a Google Business Profile?", answer: "No. Claiming a profile, adding categories and services, linking a website, and setting hours are all done inside the profile Google provides at no charge. The cost is the time, roughly an afternoon for the full pass described in this article." },
