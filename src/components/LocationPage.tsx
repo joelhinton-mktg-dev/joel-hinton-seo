@@ -76,6 +76,25 @@ export default function LocationPage({ location }: LocationPageProps) {
         datePublished={location.datePublished}
         dateModified={location.dateModified}
       />
+      {location.faqSchema && location.faqs && location.faqs.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: location.faqs.map((faq) => ({
+                '@type': 'Question',
+                name: faq.question,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: faq.answer.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'),
+                },
+              })),
+            }),
+          }}
+        />
+      )}
       <PageBreadcrumb
         items={[
           { label: "Areas We Serve", href: "/areas-we-serve" },
