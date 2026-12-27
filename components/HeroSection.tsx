@@ -117,8 +117,7 @@ const HeroSection = () => {
           </p>
 
           <p className="text-lg text-muted-foreground mb-12 max-w-3xl mx-auto slide-up" style={{ animationDelay: "200ms" }}>
-            Serving Volusia and Flagler Counties. No long-term contracts.
-            Just measurable results that turn search visibility into profit.
+            AIO Growth SEO is a Daytona Beach SEO company for local service businesses in Volusia and Flagler Counties. Local SEO, AI search visibility, and lead generation, with published pricing and no long-term contracts.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16 slide-up" style={{ animationDelay: "300ms" }}>
