@@ -11,7 +11,7 @@ import {
   portOrangeLocalContent,
   sanfordLocalContent,
 } from './locationLocalContent';
-import { localSeoPublishedPricingBody } from './pricing';
+import { geoOffer, installOffer, localSeoPublishedPricingBody } from './pricing';
 
 export interface Location {
   id: string;
@@ -43,6 +43,8 @@ export interface Location {
   supplementalCopy?: string;
   localContent?: { heading: string; body: string }[];
   faqs?: { question: string; answer: string }[];
+  /** When true, LocationPage also emits FAQPage JSON-LD built from faqs. */
+  faqSchema?: boolean;
   preFaqSection?: { heading: string; body: string };
   datePublished?: string;
   dateModified?: string;
@@ -126,7 +128,9 @@ export const locations: Location[] = [
     },
     heroHeadline: 'Local SEO & Content Marketing',
     heroTagline: 'for Ormond Beach, Florida',
-    dateModified: '2026-11-07T10:00:00Z',
+    supplementalCopy: `Local SEO services in Ormond Beach are provided by AIO Growth SEO, based next door in Daytona Beach. The work covers Google Business Profile optimization, local SEO, content marketing, and AI search visibility for medical and dental practices, legal and financial services, home services, and restaurants across Ormond Beach. Most businesses start with a one-time install at ${installOffer.priceRange}. Done-for-you runs ${geoOffer.build} to build plus ${geoOffer.monthly.replace('/mo', '')} a month.`,
+    faqSchema: true,
+    dateModified: '2026-12-27T10:00:00Z',
     faqs: [
       {
         question: 'Do you specialize in Ormond Beach marketing?',
@@ -173,7 +177,9 @@ export const locations: Location[] = [
     },
     heroHeadline: 'Local SEO & Digital Marketing',
     heroTagline: 'for Port Orange, Florida',
-    dateModified: '2026-11-07T10:00:00Z',
+    supplementalCopy: `Local SEO services in Port Orange are provided by AIO Growth SEO, based ten minutes away in Daytona Beach. The work covers Google Business Profile optimization, local SEO, review generation, and AI search visibility for home services, medical and dental practices, and family businesses across Port Orange. Most businesses start with a one-time install at ${installOffer.priceRange}. Done-for-you runs ${geoOffer.build} to build plus ${geoOffer.monthly.replace('/mo', '')} a month.`,
+    faqSchema: true,
+    dateModified: '2026-12-27T10:00:00Z',
     faqs: [
       {
         question: 'Do you specialize in Port Orange marketing?',
@@ -262,7 +268,9 @@ export const locations: Location[] = [
     },
     heroHeadline: 'Digital Marketing & Local SEO',
     heroTagline: 'for New Smyrna Beach Businesses',
-    dateModified: '2026-12-16T10:00:00Z',
+    supplementalCopy: `Local SEO and digital marketing services in New Smyrna Beach are provided by AIO Growth SEO, based up the road in Daytona Beach. The work covers Google Business Profile management, local SEO, content marketing, and AI search visibility for restaurants, home services, medical and dental practices, and professional services across New Smyrna Beach and southeast Volusia County. Most businesses start with a one-time install at ${installOffer.priceRange}. Done-for-you runs ${geoOffer.build} to build plus ${geoOffer.monthly.replace('/mo', '')} a month.`,
+    faqSchema: true,
+    dateModified: '2026-12-27T10:00:00Z',
     faqs: [
       {
         question: 'Do you work with businesses in New Smyrna Beach?',

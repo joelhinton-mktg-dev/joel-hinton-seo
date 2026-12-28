@@ -98,6 +98,10 @@ You can test this today for free. Ask three AI tools the question your best cust
 
 We serve the whole coast, from [Port Orange](/areas-we-serve/port-orange) down through New Smyrna and Edgewater. There are no long-term contracts, and you will always know what we did and what it moved.`,
   },
+  {
+    heading: 'How long does local SEO take to work in New Smyrna Beach?',
+    body: `Profile fixes usually show first, inside 30 days: corrected hours, the right categories, fresh photos, reviews coming in. Page work follows. Across our Volusia County work we are seeing page one in 45 to 60 days, with many terms in the top 30. Visitor searches around Flagler Avenue move faster; resident searches on the mainland build more slowly and hold longer.`,
+  },
 ];
 
 export const portOrangeLocalContent: LocalContentSection[] = [
@@ -121,6 +125,10 @@ export const portOrangeLocalContent: LocalContentSection[] = [
     heading: 'Nearby, Accountable, Month-to-Month',
     body: `We're a [Daytona Beach](/areas-we-serve/daytona-beach) company ten minutes away, also serving [New Smyrna Beach](/areas-we-serve/new-smyrna-beach) next door. No contracts. Real reporting.`,
   },
+  {
+    heading: 'What do local SEO services include in Port Orange?',
+    body: `A complete Google Business Profile with your services and service area set. A page for each service you sell, written for Port Orange neighborhoods like Cypress Head and Waters Edge. Steady reviews from real customers, asked for after every job. Listings that match your profile everywhere they appear. And monthly reporting that ties rankings to calls, so you can see what the work did.`,
+  },
 ];
 
 export const ormondBeachLocalContent: LocalContentSection[] = [
@@ -143,6 +151,10 @@ export const ormondBeachLocalContent: LocalContentSection[] = [
   {
     heading: "Plus the Search Layer Nobody's Claimed",
     body: `[GEO optimization](/services/geo-optimization) — being the business AI assistants cite when someone asks for a recommendation — is wide open in Ormond. It's in every plan we run. We're based next door in [Daytona Beach](/areas-we-serve/daytona-beach) and serve [Holly Hill](/areas-we-serve/holly-hill) between us. Month-to-month, no contracts.`,
+  },
+  {
+    heading: 'What does local SEO include for an Ormond Beach business?',
+    body: `A claimed and complete Google Business Profile with the right categories and every service listed. A page for each service and each part of town you serve, from Granada Boulevard to Ormond-by-the-Sea. Reviews asked for after every job and answered. Listings that match everywhere they appear. And content with enough local detail that buyers, and the AI tools they ask, can tell you apart from a Daytona Beach template.`,
   },
 ];
 

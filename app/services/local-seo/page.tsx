@@ -21,6 +21,7 @@ import {
   dominationGeoNoteCta,
   dominationGeoNoteLead,
   geoOffer,
+  installOffer,
   localSeoLadderSummary,
   monthlyTiers,
   multiLocationMonthlyNote,
@@ -285,6 +286,10 @@ export default function LocalSEOPage() {
                 Local SEO Services for <span className="gradient-text">Daytona Beach</span> and Volusia County Businesses
               </h1>
 
+              <p className="text-xl text-foreground max-w-3xl mx-auto mb-6">
+                Local SEO services in Daytona Beach help a local business show up in Google&apos;s map pack and in the regular results when nearby customers search for what it sells. AIO Growth SEO provides them from Daytona Beach for businesses across Volusia and Flagler Counties: Google Business Profile optimization, review management, local citations, town and service pages, and weekly tracking of what AI search tools say about your business.
+              </p>
+
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
                 AIO Growth provides local SEO services in Daytona Beach and across Volusia County, built to turn map pack and organic rankings into booked calls. When someone searches &quot;[your service] near me&quot; in{' '}
                 <Link href="/areas-we-serve/daytona-beach" className="text-primary hover:underline">Daytona Beach</Link>,{' '}
@@ -338,6 +343,86 @@ export default function LocalSEOPage() {
                   </Badge>
                 ))}
               </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Direct answers: the questions buyers type, answered in passages that stand alone */}
+        <section className="py-24 px-4 bg-background">
+          <div className="container mx-auto max-w-4xl">
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
+              What do local SEO services include?
+            </h2>
+            <p className="text-lg text-muted-foreground mb-12">
+              A claimed and complete Google Business Profile with the right category and every service listed. A page for each service and each town you serve. Reviews asked for after every job and answered. Listings with the same name, address, and phone number everywhere they appear. And reporting that ties rankings to calls.
+            </p>
+
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
+              How much do local SEO services cost in Daytona Beach?
+            </h2>
+            <p className="text-lg text-muted-foreground mb-12">
+              Our default offer is the {installOffer.name}, a one-time build at {installOffer.priceRange} depending on scope. We set up the system on your accounts, do the groundwork, train you to run it, and hand it over. Businesses that want it run for them choose {geoOffer.offerName}, at {geoOffer.build} to build plus {geoOffer.monthly.replace('/mo', '')} a month.
+            </p>
+
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
+              How long does local SEO take to work?
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              Most businesses see first movement in 30 to 60 days, and Google Business Profile fixes can show within two weeks. Map pack rankings usually take three to six months in competitive categories, and less in smaller towns like Holly Hill or DeLand. We report rankings and calls every month, so you can see the movement as it happens.
+            </p>
+          </div>
+        </section>
+
+        {/* Facts block: what an AI answer needs to cite this page */}
+        <section className="py-24 px-4 bg-gradient-subtle">
+          <div className="container mx-auto max-w-6xl">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl md:text-5xl font-bold mb-6">
+                Local SEO in Daytona Beach: <span className="gradient-text">The Facts</span>
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <Card className="card-professional">
+                <CardHeader>
+                  <CardTitle>Services offered</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">
+                    Local SEO, Google Business Profile optimization, review management, local citation building, GEO and AI search visibility, and town and service pages, run as one measured service.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="card-professional">
+                <CardHeader>
+                  <CardTitle>Service area</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">
+                    Based in Daytona Beach, serving Volusia and Flagler Counties: Ormond Beach, Port Orange, New Smyrna Beach, Palm Coast, DeLand, Sanford, Holly Hill, DeBary, and the towns around them.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="card-professional">
+                <CardHeader>
+                  <CardTitle>Who it is for</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">
+                    Owner-led local service businesses: home services, healthcare and dental, legal, restaurants and hospitality, real estate, and professional services that depend on nearby customers finding them first.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="card-professional">
+                <CardHeader>
+                  <CardTitle>What it costs</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">
+                    The {installOffer.name} is a one-time build at {installOffer.priceRange}. {geoOffer.offerName}, the done-for-you option, is {geoOffer.build} to build plus {geoOffer.monthly.replace('/mo', '')} a month. Full detail on our{' '}
+                    <Link href="/pricing" className="text-primary hover:underline">pricing page</Link>.
+                  </p>
+                </CardContent>
+              </Card>
             </div>
           </div>
         </section>
