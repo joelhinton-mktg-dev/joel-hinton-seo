@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
+import { geoOffer, guidanceAttach, installOffer } from '@/data/pricing';
 
 interface SpotsConfig {
   total: number;
@@ -61,7 +62,7 @@ export function OfferStack({
         </motion.div>
 
         <div className="grid md:grid-cols-2 gap-6 max-w-3xl mx-auto">
-          {/* Standard Pricing */}
+          {/* Done for you: The Answer Engine */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -70,26 +71,29 @@ export function OfferStack({
             className="bg-slate-800 rounded-2xl p-8 border border-slate-700 opacity-75"
           >
             <h3 className="text-xl font-semibold text-slate-300 mb-6">
-              Standard Pricing
+              {geoOffer.offerName}
             </h3>
             <div className="space-y-4">
               <div>
                 <p className="text-sm text-slate-500 uppercase tracking-wider">
                   Setup
                 </p>
-                <p className="text-3xl font-bold text-white">$1,500</p>
+                <p className="text-3xl font-bold text-white">{geoOffer.build}</p>
               </div>
               <div>
                 <p className="text-sm text-slate-500 uppercase tracking-wider">
                   Monthly
                 </p>
-                <p className="text-3xl font-bold text-white">$500</p>
+                <p className="text-3xl font-bold text-white">{geoOffer.monthly.replace('/mo', '')}</p>
                 <p className="text-sm text-slate-500">/month</p>
               </div>
             </div>
+            <p className="text-sm text-slate-400 mt-4">
+              Done for you. {geoOffer.eligibility}.
+            </p>
           </motion.div>
 
-          {/* Launch Offer */}
+          {/* Default offer: the install */}
           <motion.div
             initial={{ opacity: 0, x: 20 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -98,29 +102,31 @@ export function OfferStack({
             className="relative bg-slate-800 rounded-2xl p-8 border-2 border-emerald-500 shadow-[0_0_30px_rgba(16,185,129,0.2)]"
           >
             <Badge className="absolute -top-3 left-1/2 -translate-x-1/2 bg-emerald-500 text-white border-0 px-4 py-1">
-              5 Spots Only — 50% Off
+              Our Default Offer
             </Badge>
             <h3 className="text-xl font-semibold text-white mb-6 mt-2">
-              Launch Offer
+              {installOffer.name}
             </h3>
             <div className="space-y-4">
               <div>
                 <p className="text-sm text-slate-500 uppercase tracking-wider">
                   Setup
                 </p>
-                <p className="text-sm text-slate-500 line-through">$1,500</p>
-                <p className="text-3xl font-bold text-emerald-400">$750</p>
+                <p className="text-3xl font-bold text-emerald-400">{installOffer.priceRange}</p>
+                <p className="text-sm text-slate-500">{installOffer.billing}</p>
               </div>
               <div>
                 <p className="text-sm text-slate-500 uppercase tracking-wider">
                   Monthly
                 </p>
-                <p className="text-3xl font-bold text-white">$500</p>
-                <p className="text-sm text-slate-500">/month</p>
+                <p className="text-3xl font-bold text-white">Optional</p>
+                <p className="text-sm text-slate-500">
+                  {guidanceAttach.name}, {guidanceAttach.price}, install buyers only
+                </p>
               </div>
             </div>
             <p className="text-sm text-slate-400 mt-4">
-              Month-to-month. No lock-in. Cancel anytime.
+              One-time install. You run it, you own it.
             </p>
             <Button
               onClick={onApplyClick}
