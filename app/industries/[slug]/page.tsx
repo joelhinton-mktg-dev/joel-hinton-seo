@@ -11,7 +11,7 @@ import { Badge } from '@/components/ui/badge';
 import { Separator } from '@/components/ui/separator';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { industries, getIndustryBySlug, getColorClasses, getGradientClasses } from '@/data/industries';
-import { monthlyTiers } from '@/data/pricing';
+import { installOffer, pricingHref } from '@/data/pricing';
 import IndustryContactSection from './IndustryContactSection';
 
 interface IndustryPageProps {
@@ -463,9 +463,10 @@ export default async function IndustryPage({ params }: IndustryPageProps) {
                   What&apos;s the investment for {industry.name.toLowerCase()} marketing?
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Our {industry.name.toLowerCase()} marketing packages start at {monthlyTiers[0].price} for local SEO ({monthlyTiers[0].name})
-                  and go up to comprehensive programs including SEO, paid ads, and automation. We&apos;ll recommend the right
-                  investment based on your goals and competitive landscape.
+                  Our {industry.name.toLowerCase()} marketing work starts with a one-time {installOffer.name}
+                  and goes up to comprehensive programs including SEO, paid ads, and automation. We&apos;ll recommend the right
+                  investment based on your goals and competitive landscape. Current prices are on our{' '}
+                  <Link href={pricingHref} className="text-primary hover:underline">pricing page</Link>.
                 </AccordionContent>
               </AccordionItem>
             </Accordion>

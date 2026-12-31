@@ -16,8 +16,8 @@ import {
   customToolsOffer,
   funnelSprintOffer,
   geoOffer,
-  monthlyTiers,
-  seoMonthlyTiers,
+  installOffer,
+  pricingHref,
 } from '@/data/pricing';
 
 export default function ServicesPage() {
@@ -315,7 +315,7 @@ export default function ServicesPage() {
                       </div>
                       <div className="flex justify-between">
                         <span>Local SEO:</span>
-                        <span className="text-green-600">{monthlyTiers[0].price} to {monthlyTiers[2].price}</span>
+                        <Link href={pricingHref} className="text-green-600 hover:underline">{installOffer.billing} install</Link>
                       </div>
                     </div>
                   </div>
@@ -327,7 +327,7 @@ export default function ServicesPage() {
                     <div className="space-y-2 text-sm">
                       <div className="flex justify-between">
                         <span>SEO Services:</span>
-                        <span className="text-blue-600">{seoMonthlyTiers[0].price} to {seoMonthlyTiers[1].price}</span>
+                        <Link href={pricingHref} className="text-blue-600 hover:underline">{installOffer.billing} install</Link>
                       </div>
                       <div className="flex justify-between">
                         <span>GEO Optimization:</span>

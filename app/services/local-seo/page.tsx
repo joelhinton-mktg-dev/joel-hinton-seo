@@ -18,14 +18,12 @@ import ContactDialog from '../../../components/ContactDialog';
 import { useContactDialog } from '@/hooks/useContactDialog';
 import { businessTypes } from '@/types/contact-forms';
 import {
-  dominationGeoNoteCta,
-  dominationGeoNoteLead,
   geoOffer,
   installOffer,
-  localSeoLadderSummary,
-  monthlyTiers,
-  multiLocationMonthlyNote,
-  setupTiers,
+  installTierCards,
+  offerLadderProse,
+  ongoingOptions,
+  pricingHref,
 } from '@/data/pricing';
 import { SITE_PHONE, SITE_PHONE_TEL } from '@/data/site';
 
@@ -237,7 +235,7 @@ const faqSchema = {
     },
     {
       question: 'How much does local SEO cost in Volusia County?',
-      answer: `For most Volusia County service businesses, published monthly plans are ${localSeoLadderSummary} depending on how many cities you are targeting and how competitive your category is. Holly Hill and DeLand are less expensive to rank in than Daytona Beach proper. We have a full breakdown of what drives the cost on our pricing page and a detailed guide to local SEO cost in Daytona Beach.`,
+      answer: `${offerLadderProse} Scope depends on how many cities you are targeting and how competitive your category is. Holly Hill and DeLand are less expensive to rank in than Daytona Beach proper. We have a full breakdown of what drives the cost on our pricing page and a detailed guide to local SEO cost in Daytona Beach.`,
     },
     ...peopleAlsoAskFaqs,
   ].map((faq) => ({
@@ -361,7 +359,8 @@ export default function LocalSEOPage() {
               How much do local SEO services cost in Daytona Beach?
             </h2>
             <p className="text-lg text-muted-foreground mb-12">
-              Our default offer is the {installOffer.name}, a one-time build at {installOffer.priceRange} depending on scope. We set up the system on your accounts, do the groundwork, train you to run it, and hand it over. Businesses that want it run for them choose {geoOffer.offerName}, at {geoOffer.build} to build plus {geoOffer.monthly.replace('/mo', '')} a month.
+              Our default offer is the {installOffer.name}, a one-time build scoped to your business. We set up the system on your accounts, do the groundwork, train you to run it, and hand it over. Mid-size and multi-location businesses that want it run for them choose {geoOffer.offerName}, our done-for-you service. Current prices are on our{' '}
+              <Link href={pricingHref} className="text-primary hover:underline">pricing page</Link>.
             </p>
 
             <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
@@ -418,8 +417,8 @@ export default function LocalSEOPage() {
                 </CardHeader>
                 <CardContent>
                   <p className="text-muted-foreground">
-                    The {installOffer.name} is a one-time build at {installOffer.priceRange}. {geoOffer.offerName}, the done-for-you option, is {geoOffer.build} to build plus {geoOffer.monthly.replace('/mo', '')} a month. Full detail on our{' '}
-                    <Link href="/pricing" className="text-primary hover:underline">pricing page</Link>.
+                    The {installOffer.name} is a one-time build. {geoOffer.offerName} is the done-for-you option for mid-size and multi-location businesses. Current prices are on our{' '}
+                    <Link href={pricingHref} className="text-primary hover:underline">pricing page</Link>.
                   </p>
                 </CardContent>
               </Card>
@@ -651,19 +650,21 @@ export default function LocalSEOPage() {
                 Local SEO <span className="gradient-text">Pricing</span>
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Transparent pricing with no hidden fees. Build your local presence once, then maintain momentum.
+                Transparent pricing with no hidden fees. Start with a one-time install; ongoing options are optional.
               </p>
             </div>
 
             <div className="mb-16">
-              <h3 className="text-2xl font-bold text-center mb-8">Foundation Setup</h3>
+              <h3 className="text-2xl font-bold text-center mb-8">Install (one-time)</h3>
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-                {setupTiers.map((tier) => (
+                {installTierCards.map((tier) => (
                   <Card key={tier.name} className="card-professional border-green-200 flex flex-col h-full">
                     <CardHeader className="text-center">
                       <Badge variant="secondary" className="w-fit mx-auto mb-4">One-Time Setup</Badge>
                       <CardTitle className="text-2xl">{tier.name}</CardTitle>
-                      <div className="text-4xl font-bold text-green-600 mt-2">{tier.price}</div>
+                      <div className="text-4xl font-bold text-green-600 mt-2">
+                        <Link href={pricingHref} className="hover:underline">See pricing</Link>
+                      </div>
                       <CardDescription>One-time investment</CardDescription>
                     </CardHeader>
                     <CardContent className="space-y-4 flex flex-col flex-1">
@@ -685,31 +686,22 @@ export default function LocalSEOPage() {
             </div>
 
             <div className="max-w-4xl mx-auto">
-              <h3 className="text-2xl font-bold text-center mb-8">Monthly Plans</h3>
+              <h3 className="text-2xl font-bold text-center mb-8">Ongoing Options</h3>
               <div className="space-y-4">
-                {monthlyTiers.map((tier) => (
+                {ongoingOptions.map((tier) => (
                   <div
                     key={tier.name}
                     className={`p-4 border rounded-lg ${tier.highlighted ? 'border-green-200 bg-green-50' : ''}`}
                   >
                     <div className="flex justify-between items-center mb-2">
                       <span className="font-semibold">{tier.name}</span>
-                      <span className="text-xl font-bold text-green-600">{tier.price}</span>
+                      <Link href={pricingHref} className="text-xl font-bold text-green-600 hover:underline">See pricing</Link>
                     </div>
                     <ul className="text-sm text-muted-foreground space-y-1">
                       {tier.features.map((feature) => (
                         <li key={feature}>• {feature}</li>
                       ))}
                     </ul>
-                    {tier.name === 'Domination' && (
-                      <p className="text-xs text-muted-foreground mt-2">
-                        {dominationGeoNoteLead}{' '}
-                        <Link href={geoOffer.href} className="text-primary hover:underline">
-                          {dominationGeoNoteCta} {geoOffer.offerName}
-                        </Link>
-                        .
-                      </p>
-                    )}
                     <Button
                       size="sm"
                       className={`mt-3 ${tier.highlighted ? 'bg-green-600 hover:bg-green-700 text-white' : 'bg-green-600/90 hover:bg-green-700 text-white'}`}
@@ -723,7 +715,6 @@ export default function LocalSEOPage() {
                   </div>
                 ))}
               </div>
-              <p className="text-sm text-muted-foreground text-center mt-6">{multiLocationMonthlyNote}</p>
             </div>
           </div>
         </section>
@@ -1099,7 +1090,7 @@ export default function LocalSEOPage() {
                   How much does local SEO cost in Volusia County?
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  For most Volusia County service businesses, published monthly plans are {localSeoLadderSummary} depending on how many cities you are targeting and how competitive your category is. Holly Hill and DeLand are less expensive to rank in than Daytona Beach proper. We have a full breakdown of what drives the cost on our{' '}
+                  {offerLadderProse} Scope depends on how many cities you are targeting and how competitive your category is. Holly Hill and DeLand are less expensive to rank in than Daytona Beach proper. We have a full breakdown of what drives the cost on our{' '}
                   <Link href="/pricing" className="text-primary hover:underline">pricing page</Link>
                   {' '}and a detailed guide to{' '}
                   <Link href="/blog/how-much-does-local-seo-cost-daytona-beach" className="text-primary hover:underline">
