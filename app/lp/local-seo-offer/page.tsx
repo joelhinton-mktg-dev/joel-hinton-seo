@@ -520,7 +520,7 @@ export default function LocalSEOOfferPage() {
         subheadline="An AI-powered Local SEO system that generates consistent visibility, content, and backlinks — built by an 11-year SEO veteran who&apos;s scaled local business traffic by 250%+"
         ctaText="Apply for a Spot"
         onCtaClick={openModal}
-        badgeText="Limited — 5 Spots"
+        badgeText="Limited: 5 Spots"
         secondaryCtaText="Book a Free Strategy Call"
         secondaryCtaHref="https://calendly.com/joel-aiogrowthseo/30min"
         spotsConfig={SPOTS_CONFIG}
