@@ -2,125 +2,99 @@
  * LIVE pricing source of truth. All pages import from here.
  * Do not hardcode prices elsewhere. Notion points here, not the reverse.
  *
- * Current public offers:
- * - GEO (standalone): The Answer Engine, $2,500 build + $1,500/mo
- * - SEO / Local SEO monthly: Growth $500/mo, Authority $1,000/mo, Domination $1,500-$2,500/mo
- * - Local SEO Foundation setup: Single $1,500 / Multi $2,500 / Regional $5,000
- * - customToolsOffer: leave as-is until Joel confirms the live number
+ * Locked ladder (the only public pricing):
+ * - DIY course: $297, includes a $300 credit toward done-for-you (diyCourse)
+ * - Install (default offer): one-time $2,500 / $3,500 / $5,000 (installOffer)
+ * - Guidance: about $500/mo, install buyers only (guidanceAttach). Never a standalone plan.
+ * - Done for you: The Answer Engine, $2,500 setup + $1,500/mo, mid-size and
+ *   multi-location businesses only, with the 90-day guarantee (geoOffer)
+ *
+ * Retired, do not reintroduce: the standalone SMB monthly retainer (the $1,500 setup /
+ * $500/mo model, Growth / Authority / Domination monthly tiers, and the
+ * Single-Location / Multi-Location / Regional Foundation setup tiers).
+ * White-label ($297/client) is a separate partner offer and is never quoted alongside this ladder.
+ *
+ * Where prices may appear: /pricing and /lp/local-seo-offer only. Every other page,
+ * component, and blog post describes the offers without a figure and points to
+ * pricingHref (use offerLadderProse / localSeoPublishedPricingBody).
+ *
+ * Not on the ladder and left as-is pending Joel: agenticOffer / agenticEngineTiers
+ * (protected /services/agentic-seo page), funnelSprintOffer, ecommerceMonthlyTiers,
+ * customToolsOffer.
  */
-export const setupTiers = [
-  {
-    name: 'Single-Location',
-    price: '$1,500',
-    description:
-      'We make your existing site technically sound, run a full gap analysis plus market, keyword, and AI-prompt research, and build your topical map and execution roadmap — then add up to 10 new service-area and service pages (any mix). You own all of it.',
-    serviceLabel: 'Single-Location Foundation - $1,500',
-  },
-  {
-    name: 'Multi-Location',
-    price: '$2,500',
-    description:
-      'Everything in Single-Location, built across 2–5 locations / Google Business Profiles, with programmatic location and service pages for every market. You own all of it.',
-    serviceLabel: 'Multi-Location Foundation - $2,500',
-  },
-  {
-    name: 'Regional',
-    price: '$5,000',
-    description:
-      'For 6+ locations or multiple markets — a heavy programmatic build to own search across your entire region. You own all of it.',
-    serviceLabel: 'Regional Foundation - $5,000',
-  },
-] as const;
 
-export const monthlyTiers = [
-  {
-    name: 'Growth',
-    price: '$500/mo',
-    features: [
-      '4–6 articles',
-      '2–3 backlinks',
-      '4 Google Business Profile posts',
-      'Monitoring',
-    ],
-    serviceLabel: 'Growth - $500/mo',
-  },
-  {
-    name: 'Authority',
-    price: '$1,000/mo',
-    features: [
-      '6–8 articles',
-      '3–6 backlinks',
-      'Strategic link building',
-    ],
-    serviceLabel: 'Authority - $1,000/mo',
-    highlighted: true,
-  },
-  {
-    name: 'Domination',
-    price: '$1,500-$2,500/mo',
-    features: [
-      'Complete SEO + GEO plan',
-      '10+ articles',
-      '5+ backlinks',
-      'Organic Reddit growth',
-      'Review acquisition',
-      'Full AI-search optimization',
-    ],
-    serviceLabel: 'Domination - $1,500-$2,500/mo',
-    note: 'Includes baseline GEO/AEO. For a dedicated GEO build see The Answer Engine.',
-    noteHref: '/services/geo-optimization',
-  },
-] as const;
+/** Where content pages send readers for figures. */
+export const pricingHref = '/pricing';
 
-export const multiLocationMonthlyNote =
-  'More than 3 locations or Google Business Profiles? Monthly starts at $1,000.';
-
-/** Flat SEO Foundation — used on /seo-services only (not location-tiered). */
-export const seoFoundation = {
-  price: '$1,500',
-  serviceLabel: 'SEO Foundation - $1,500',
-  features: [
-    'Technical audit',
-    'Gap analysis',
-    'Keyword + AI-prompt research',
-    'Topical map + roadmap',
-    'On-page optimization',
-    'Schema implementation',
-    'Develop up to 10 additional pages',
-  ],
+/** DIY course, bottom rung of the ladder. */
+export const diyCourse = {
+  name: 'DIY Course',
+  price: '$297',
+  credit: '$300 credit toward done-for-you',
+  oneLine: 'The full system, nothing withheld. You implement it yourself.',
+  serviceLabel: 'DIY Course - $297',
 } as const;
 
-/** Monthly ladder for /seo-services — no location or GBP language. */
-export const seoMonthlyTiers = [
-  {
-    name: 'Growth',
-    price: '$500/mo',
-    features: ['4–6 articles', '2–3 backlinks', 'Monitoring'],
-    serviceLabel: 'Growth - $500/mo',
-  },
-  {
-    name: 'Authority',
-    price: '$1,000/mo',
-    features: ['6–8 articles', '3–6 backlinks', 'Strategic link building'],
-    serviceLabel: 'Authority - $1,000/mo',
-    highlighted: true,
-  },
-  {
-    name: 'Domination',
-    price: '$1,500-$2,500/mo',
-    features: [
-      'Complete SEO + GEO plan',
-      '10+ articles',
-      '5+ backlinks',
-      'Organic Reddit growth',
-      'Review acquisition',
-      'Full AI-search optimization',
-    ],
-    serviceLabel: 'Domination - $1,500-$2,500/mo',
-    note: 'Includes baseline GEO/AEO. For a dedicated GEO build see The Answer Engine.',
-    noteHref: '/services/geo-optimization',
-  },
-] as const;
+/**
+ * Install-first ladder (confirmed by Joel 2026-12-12):
+ * Course $297 (DIY) -> Install (one-time, the default offer) -> Guidance attach -> DFY monthly
+ * (The Answer Engine, reserved for mid-size and multi-location businesses).
+ * Tier names are working names. Publish the range and what an install is, not per-tier feature lists.
+ * No guarantee on the install; the 90-day AI-naming guarantee stays with the DFY offer only.
+ */
+export const installOffer = {
+  name: 'Agentic SEO Install',
+  oneLine: 'We build your AI visibility system, hand you the keys, and train you to run it.',
+  priceRange: '$2,500 to $5,000',
+  priceFrom: '$2,500',
+  priceTo: '$5,000',
+  billing: 'one-time',
+  tiers: [
+    { name: 'Core Install', price: '$2,500' },
+    { name: 'Install + Kickstart', price: '$3,500' },
+    { name: 'Install + Launch', price: '$5,000' },
+  ],
+  timeToRun: 'about 30 minutes a week',
+} as const;
+
+/** Guidance attach: monthly review for install buyers only. They still run the system. */
+export const guidanceAttach = {
+  name: 'Guidance',
+  price: 'about $500/mo',
+  monthly: '$500',
+  eligibility: 'Install buyers only',
+  description: 'We review your queue and results with you each month. You still run it.',
+} as const;
+
+/**
+ * LIVE GEO public price. Single current offer. Do not reintroduce
+ * Growth / Authority / Domination on any GEO surface.
+ * Site, PRs, and content should read this object, not Notion.
+ */
+export const geoOffer = {
+  name: 'GEO Optimization',
+  offerName: 'The Answer Engine',
+  description:
+    'The current GEO offer is The Answer Engine: $2,500 to build plus $1,500 a month, 90 days then month to month, with a 90-day AI citation guarantee.',
+  href: '/services/geo-optimization',
+  costPageHref: '/blog/what-generative-engine-optimization-costs-local-business',
+  headline: 'The Answer Engine',
+  subhead:
+    'One flagship GEO offer. A one-time $2,500 build plus $1,500 a month. The first 90 days are the commitment, then it runs month to month, with a 90-day AI citation guarantee.',
+  price: '$2,500 build + $1,500/mo',
+  build: '$2,500',
+  monthly: '$1,500/mo',
+  term: '90 days, then month to month',
+  eligibility: 'For mid-size and multi-location businesses',
+  guarantee: '90-day AI citation guarantee',
+  features: [
+    'Schema, entity mapping, and AI-prompt research',
+    'Answer-focused content and Google Business Profile work',
+    'AI-citation building and tracking',
+    'Monthly measurement on a fixed local prompt set',
+  ],
+  serviceLabel: 'The Answer Engine - $2,500 build + $1,500/mo',
+} as const;
 
 /** Agentic SEO Site — /services/agentic-seo flagship offer. */
 export const agenticOffer = {
@@ -228,35 +202,6 @@ export const funnelSprintOffer = {
   serviceLabel: 'Funnel Sprint - $5,000',
 } as const;
 
-/**
- * LIVE GEO public price. Single current offer. Do not reintroduce
- * Growth / Authority / Domination on any GEO surface.
- * Site, PRs, and content should read this object, not Notion.
- */
-export const geoOffer = {
-  name: 'GEO Optimization',
-  offerName: 'The Answer Engine',
-  description:
-    'The current GEO offer is The Answer Engine: $2,500 to build plus $1,500 a month, 90 days then month to month, with a 90-day AI citation guarantee.',
-  href: '/services/geo-optimization',
-  costPageHref: '/blog/what-generative-engine-optimization-costs-local-business',
-  headline: 'The Answer Engine',
-  subhead:
-    'One flagship GEO offer. A one-time $2,500 build plus $1,500 a month. The first 90 days are the commitment, then it runs month to month, with a 90-day AI citation guarantee.',
-  price: '$2,500 build + $1,500/mo',
-  build: '$2,500',
-  monthly: '$1,500/mo',
-  term: '90 days, then month to month',
-  guarantee: '90-day AI citation guarantee',
-  features: [
-    'Schema, entity mapping, and AI-prompt research',
-    'Answer-focused content and Google Business Profile work',
-    'AI-citation building and tracking',
-    'Monthly measurement on a fixed local prompt set',
-  ],
-  serviceLabel: 'The Answer Engine - $2,500 build + $1,500/mo',
-} as const;
-
 /** E-commerce SEO — monthly tiers only (no separate setup SKU). */
 export const ecommerceMonthlyTiers = [
   {
@@ -321,41 +266,103 @@ export const customToolsOffer = {
   serviceLabel: 'Custom Tools - Discovery Call',
 } as const;
 
-/** Recommended package combinations for /pricing. */
+/** Install tiers as selectable cards. Name and price only, no per-tier feature lists. */
+export const installTierCards = installOffer.tiers.map((tier) => ({
+  name: tier.name,
+  price: tier.price,
+  description: installOffer.oneLine,
+  serviceLabel: `${installOffer.name}: ${tier.name} - ${tier.price}`,
+}));
+
+/** Single install card (range, not per-tier features). */
+export const installCard = {
+  name: installOffer.name,
+  price: installOffer.priceRange,
+  billing: installOffer.billing,
+  features: [
+    'Built and set up on your accounts',
+    'We train you to run it',
+    `Runs in ${installOffer.timeToRun}`,
+    'You own all of it',
+  ],
+  serviceLabel: `${installOffer.name} - ${installOffer.priceRange}`,
+} as const;
+
+/**
+ * Ongoing options on the locked ladder. Guidance is an install attach only;
+ * The Answer Engine is the done-for-you monthly offer for mid-size and multi-location businesses.
+ */
+export const ongoingOptions = [
+  {
+    name: guidanceAttach.name,
+    price: guidanceAttach.price,
+    features: [
+      'Monthly review of your queue and results',
+      'You still run the system',
+      `${guidanceAttach.eligibility}, never a standalone plan`,
+    ],
+    serviceLabel: `${guidanceAttach.name} (install buyers only)`,
+    highlighted: false,
+  },
+  {
+    name: geoOffer.offerName,
+    price: geoOffer.price,
+    features: ['Done for you', geoOffer.eligibility, geoOffer.term, geoOffer.guarantee],
+    serviceLabel: geoOffer.serviceLabel,
+    highlighted: true,
+  },
+] as const;
+
+/**
+ * Price-free description of the ladder for content outside /pricing.
+ * Names the offers, states no figures, and points to the pricing page.
+ */
+export const offerLadderProse = `We publish our prices on our pricing page. Owners who want to do it themselves can start with the ${diyCourse.name}. Our default offer is the ${installOffer.name}, a one-time build we set up on your accounts and train you to run, and install buyers can add monthly ${guidanceAttach.name}. If you are a mid-size or multi-location business and want it run for you, ${geoOffer.offerName} is our done-for-you service.`;
+
+/** Short price-free ladder line for blog prose and FAQ answers (plain text, no link). */
+export const offerLadderShort = `Our own work starts with a one-time ${installOffer.name} that we build and train you to run, with optional monthly ${guidanceAttach.name} for install buyers and ${geoOffer.offerName}, a done-for-you option for mid-size and multi-location businesses. Current prices are on our pricing page.`;
+
+/** Same line for markdown blog bodies, with the pricing link. */
+export const offerLadderShortMd = offerLadderShort.replace('our pricing page.', `our [pricing page](${pricingHref}).`);
+
+/** Price-free rows for blog tables that describe how AIO structures its own pricing. */
+export const offerStructureRows = {
+  setup: `With us: a one-time ${installOffer.name}, scoped to your services and cities`,
+  ongoing: `With us: optional. ${guidanceAttach.name} for install buyers, or ${geoOffer.offerName} done for you for mid-size and multi-location businesses`,
+} as const;
+
+/** Full ladder with figures. For /pricing and /lp/local-seo-offer only. */
+export const publishedPricingSummary = `The ${diyCourse.name} is ${diyCourse.price} and includes a ${diyCourse.credit}. Our default offer is the ${installOffer.name}, a one-time build at ${installOffer.priceRange} that we set up on your accounts and train you to run. Install buyers can add ${guidanceAttach.name} at ${guidanceAttach.price}. For mid-size and multi-location businesses that want it run for you, ${geoOffer.offerName} is ${geoOffer.build} to build plus ${geoOffer.monthly.replace('/mo', '')} a month.`;
+
+/** Recommended options for /pricing, one per rung of the locked ladder. */
 export const pricingBundles = [
   {
-    name: 'Local Business Starter',
-    total: '$1,500 setup + $500/mo',
-    services: ['Single-Location Foundation ($1,500)', 'Growth ($500/mo)'],
-    description: 'Perfect for local service businesses ready to dominate their market',
-    savings: 'Complete local foundation',
-    serviceLabel: 'Local Business Starter Package',
+    name: diyCourse.name,
+    total: diyCourse.price,
+    services: ['The full system, nothing withheld', 'You implement it yourself', diyCourse.credit],
+    description: 'For owners, consultants, and small teams willing to implement',
+    savings: 'Lowest cost way in',
+    serviceLabel: diyCourse.serviceLabel,
   },
   {
-    name: 'Growth Marketing System',
-    total: '$3,000 setup + $1,500/mo',
+    name: installOffer.name,
+    total: `${installOffer.priceRange}, ${installOffer.billing}`,
     services: [
-      'SEO Foundation ($1,500)',
-      'Single-Location Local ($1,500)',
-      'SEO Growth ($500/mo)',
-      'Local Authority ($1,000/mo)',
+      ...installOffer.tiers.map((tier) => `${tier.name} (${tier.price})`),
+      `Optional ${guidanceAttach.name} at ${guidanceAttach.price}`,
     ],
-    description: 'Dominate traditional search with SEO + local momentum',
-    savings: 'Most comprehensive organic coverage',
+    description: installOffer.oneLine,
+    savings: 'Our default offer',
     popular: true,
-    serviceLabel: 'Growth Marketing System Package',
+    serviceLabel: installCard.serviceLabel,
   },
   {
-    name: 'Agentic + Local',
-    total: '$4,000 setup + $1,000/mo',
-    services: [
-      'Agentic SMB rebuild ($2,500)',
-      'Single-Location Local ($1,500)',
-      'Agentic Lite + Local Growth ($1,000/mo combined)',
-    ],
-    description: 'Self-improving site plus local map-pack foundation',
-    savings: 'Flagship site + local visibility',
-    serviceLabel: 'Agentic + Local Package',
+    name: geoOffer.offerName,
+    total: geoOffer.price,
+    services: ['Done for you', geoOffer.term, geoOffer.guarantee],
+    description: `We run the system for you. ${geoOffer.eligibility}.`,
+    savings: 'Fully managed',
+    serviceLabel: geoOffer.serviceLabel,
   },
 ] as const;
 
@@ -367,56 +374,27 @@ export function formatUsd(amount: number): string {
   }).format(amount);
 }
 
-/** Year-one ROI comparison for /pricing. Amounts in USD (integers). */
+const roiTraditionalLines = [
+  { label: 'SEO Retainer (12 months):', amount: 36000 },
+  { label: 'PPC Management (20% of $2K/mo):', amount: 4800 },
+  { label: 'Local SEO Add-on:', amount: 6000 },
+  { label: 'Setup/Onboarding Fees:', amount: 2500 },
+];
+const roiOurLines = [
+  { label: `${installOffer.name} (${installOffer.tiers[0].name}):`, amount: 2500 },
+  { label: `${guidanceAttach.name} (optional, ${guidanceAttach.price} for 12 months):`, amount: 6000 },
+];
+const sumAmounts = (lines: { amount: number }[]) => lines.reduce((total, line) => total + line.amount, 0);
+
+/** Year-one ROI comparison for /pricing. Amounts in USD (integers). Install + Guidance example. */
 export const roiComparison = {
-  traditionalTotal: 49300,
-  ourTotal: 17500,
-  savings: 31800,
+  traditionalTotal: sumAmounts(roiTraditionalLines),
+  ourTotal: sumAmounts(roiOurLines),
+  savings: sumAmounts(roiTraditionalLines) - sumAmounts(roiOurLines),
   traditionalFootnote: '*And you lose it all when you leave',
   ourTagline: 'Plus: You own everything. Forever.',
-  traditionalLines: [
-    { label: 'SEO Retainer (12 months):', amount: 36000 },
-    { label: 'PPC Management (20% of $2K/mo):', amount: 4800 },
-    { label: 'Local SEO Add-on:', amount: 6000 },
-    { label: 'Setup/Onboarding Fees:', amount: 2500 },
-  ],
-  ourLines: [
-    { label: 'SEO Foundation Setup:', amount: 1500 },
-    { label: 'Single-Location Local Setup:', amount: 1500 },
-    { label: 'Agentic SMB Site Setup:', amount: 2500 },
-    { label: 'Growth + Lite engine (12 months):', amount: 12000 },
-  ],
-} as const;
-
-/**
- * Install-first ladder (confirmed by Joel 2026-12-12):
- * Course $297 (DIY) -> Install (one-time, the default offer) -> Guidance attach -> DFY monthly
- * (The Answer Engine, reserved for multi-location and larger businesses).
- * Tier names are working names. Publish the range and what an install is, not per-tier feature lists.
- * No guarantee on the install; the 90-day AI-naming guarantee stays with the DFY offer only.
- */
-export const installOffer = {
-  name: 'Agentic SEO Install',
-  oneLine: 'We build your AI visibility system, hand you the keys, and train you to run it.',
-  priceRange: '$2,500 to $5,000',
-  priceFrom: '$2,500',
-  priceTo: '$5,000',
-  billing: 'one-time',
-  tiers: [
-    { name: 'Core Install', price: '$2,500' },
-    { name: 'Install + Kickstart', price: '$3,500' },
-    { name: 'Install + Launch', price: '$5,000' },
-  ],
-  timeToRun: 'about 30 minutes a week',
-} as const;
-
-/** Guidance attach: monthly review for install buyers only. They still run the system. */
-export const guidanceAttach = {
-  name: 'Guidance',
-  price: '$500/mo',
-  monthly: '$500',
-  eligibility: 'Install buyers only',
-  description: 'We review your queue and results with you each month. You still run it.',
+  traditionalLines: roiTraditionalLines,
+  ourLines: roiOurLines,
 } as const;
 
 export const geoOfferProse = {
@@ -424,20 +402,13 @@ export const geoOfferProse = {
   full: `${geoOffer.offerName}: a one-time ${geoOffer.build} build plus ${geoOffer.monthly.replace('/mo', '')} a month. ${geoOffer.term}, with a ${geoOffer.guarantee}.`,
 } as const;
 
-export const dominationGeoNoteLead = 'Includes baseline GEO/AEO.';
-export const dominationGeoNoteCta = 'For a dedicated GEO build see';
-
-export const localSeoLadderSummary = `${monthlyTiers[0].name} ${monthlyTiers[0].price}, ${monthlyTiers[1].name} ${monthlyTiers[1].price}, and ${monthlyTiers[2].name} ${monthlyTiers[2].price}`;
-
-export const localSeoSetupSummary = setupTiers
-  .map((tier) => `${tier.name} ${tier.price}`)
-  .join(', ');
-
+/** Location and area pages: market context plus the price-free ladder and a pricing-page link. */
 export function localSeoPublishedPricingBody(marketLead: string): string {
-  return `${marketLead} Published monthly plans are ${localSeoLadderSummary}. Foundation setup is location-tiered: ${localSeoSetupSummary}. See our [pricing page](/pricing) for current plans.`;
+  return `${marketLead} ${offerLadderProse} See our [pricing page](${pricingHref}) for current prices.`;
 }
 
-export const seoCardPrice = `From ${seoFoundation.price} setup + ${seoMonthlyTiers[0].price}`;
-export const localSeoCardPrice = `From ${setupTiers[0].price} setup + ${monthlyTiers[0].price}`;
+/** Service-card price slots outside /pricing: offer shape, no figure. */
+export const seoCardPrice = 'One-time install, see pricing';
+export const localSeoCardPrice = seoCardPrice;
 export const ecommerceCardPrice = `${ecommerceMonthlyTiers[0].price} to ${ecommerceMonthlyTiers[1].price}`;
 export const leadGenCardPrice = funnelSprintOffer.ongoingTiers[0].price;

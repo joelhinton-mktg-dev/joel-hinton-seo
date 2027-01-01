@@ -9,19 +9,17 @@ import {
   agenticEngineTiers,
   agenticOffer,
   customToolsOffer,
-  dominationGeoNoteCta,
-  dominationGeoNoteLead,
   ecommerceMonthlyTiers,
   formatUsd,
   funnelSprintOffer,
   geoOffer,
-  monthlyTiers,
-  multiLocationMonthlyNote,
+  guidanceAttach,
+  installCard,
+  installOffer,
+  installTierCards,
+  ongoingOptions,
   pricingBundles,
   roiComparison,
-  seoFoundation,
-  seoMonthlyTiers,
-  setupTiers,
 } from '@/data/pricing';
 import ContactDialog from '../../components/ContactDialog';
 import { useContactDialog } from '@/hooks/useContactDialog';
@@ -135,8 +133,8 @@ export default function PricingPage() {
           </h1>
 
           <p className="text-xl text-muted-foreground mb-8 max-w-3xl mx-auto">
-            Build a solid foundation with one-time setup, then maintain momentum with affordable monthly optimization.
-            You own everything we build.
+            Start with a one-time install we build on your accounts and train you to run. Add monthly Guidance if you
+            want a second set of eyes, or have us run it for you. You own everything we build.
           </p>
 
           <div className="flex flex-wrap justify-center gap-4 mb-12">
@@ -161,13 +159,13 @@ export default function PricingPage() {
         </div>
       </section>
 
-      {/* Setup + Monthly Model Explanation */}
+      {/* Install-First Model Explanation */}
       <section className="py-16 px-6 bg-white">
         <div className="container mx-auto max-w-6xl">
           <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">The Setup + Monthly Model</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">The Install-First Model</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Why pay $3,000+/month for a retainer when you can build a foundation once and maintain it for less?
+              Why pay $3,000+/month for a retainer when you can have the system built once and run it yourself?
             </p>
           </div>
 
@@ -215,29 +213,29 @@ export default function PricingPage() {
               <CardHeader>
                 <CardTitle className="text-xl text-primary flex items-center gap-2">
                   <TrendingUp className="w-5 h-5" />
-                  Our Setup + Monthly Model
+                  Our Install-First Model
                 </CardTitle>
               </CardHeader>
               <CardContent className="space-y-4">
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-primary mt-0.5 shrink-0" />
                   <div>
-                    <p className="font-medium">One-time foundation setup</p>
-                    <p className="text-sm text-muted-foreground">Build it right once, own it forever</p>
+                    <p className="font-medium">One-time install</p>
+                    <p className="text-sm text-muted-foreground">Built on your accounts, yours to keep</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-primary mt-0.5 shrink-0" />
                   <div>
-                    <p className="font-medium">Affordable monthly maintenance</p>
-                    <p className="text-sm text-muted-foreground">Keep momentum without breaking the bank</p>
+                    <p className="font-medium">We train you to run it</p>
+                    <p className="text-sm text-muted-foreground">Runs in {installOffer.timeToRun}</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
                   <Check className="w-5 h-5 text-primary mt-0.5 shrink-0" />
                   <div>
-                    <p className="font-medium">Month-to-month flexibility</p>
-                    <p className="text-sm text-muted-foreground">Cancel anytime, keep everything</p>
+                    <p className="font-medium">No retainer required</p>
+                    <p className="text-sm text-muted-foreground">{guidanceAttach.name} is optional, for install buyers only</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-3">
@@ -263,7 +261,7 @@ export default function PricingPage() {
             <Badge className="mb-4 bg-primary/10 text-primary border-primary/20">All Services</Badge>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">Transparent Pricing for Every Service</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-              Choose the services that fit your business. Mix and match setup + monthly options.
+              Choose the services that fit your business. Start with the install; ongoing options are optional.
             </p>
           </div>
 
@@ -330,24 +328,24 @@ export default function PricingPage() {
                 <div className="bg-slate-50 rounded-xl p-6">
                   <div className="flex items-center justify-between mb-4">
                     <Badge variant="secondary" className="text-sm">
-                      SEO Foundation
+                      {installCard.name}
                     </Badge>
                     <div className="text-right">
-                      <span className="text-2xl font-bold text-primary">{seoFoundation.price}</span>
-                      <span className="text-muted-foreground ml-1">one-time</span>
+                      <span className="text-2xl font-bold text-primary">{installCard.price}</span>
+                      <span className="text-muted-foreground ml-1">{installCard.billing}</span>
                     </div>
                   </div>
-                  <FeatureList features={seoFoundation.features} />
-                  <Button className="w-full mt-4" onClick={() => pick(seoFoundation.serviceLabel)}>
-                    Get SEO Foundation
+                  <FeatureList features={installCard.features} />
+                  <Button className="w-full mt-4" onClick={() => pick(installCard.serviceLabel)}>
+                    Get the Install
                   </Button>
                 </div>
                 <div>
                   <Badge variant="secondary" className="text-sm mb-4">
-                    Monthly Plans
+                    Ongoing Options
                   </Badge>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                    {seoMonthlyTiers.map((tier) => (
+                    {ongoingOptions.map((tier) => (
                       <div
                         key={tier.name}
                         className={`bg-white border rounded-lg p-4 hover:border-primary/50 transition-colors ${tier.highlighted ? 'border-primary/40 bg-primary/5' : ''}`}
@@ -357,15 +355,6 @@ export default function PricingPage() {
                           <span className="text-lg font-bold text-primary">{tier.price}</span>
                         </div>
                         <FeatureList features={tier.features} size="xs" />
-                        {tier.name === 'Domination' && (
-                          <p className="text-xs text-muted-foreground mt-2">
-                            {dominationGeoNoteLead}{' '}
-                            <Link href={geoOffer.href} className="text-primary hover:underline">
-                              {dominationGeoNoteCta} {geoOffer.offerName}
-                            </Link>
-                            .
-                          </p>
-                        )}
                         <Button variant="outline" size="sm" className="w-full mt-3" onClick={() => pick(`SEO ${tier.serviceLabel}`)}>
                           Select
                         </Button>
@@ -380,15 +369,15 @@ export default function PricingPage() {
             <ServiceCardShell
               icon={MapPin}
               name="Local SEO"
-              description="Location-tiered foundation plus monthly plans for map pack and GBP dominance"
+              description="One-time install, with optional Guidance or a done-for-you monthly plan"
               href="/services/local-seo"
               color="from-green-500 to-green-600"
             >
               <div className="space-y-8">
                 <div>
-                  <h3 className="font-semibold mb-4">Foundation Setup</h3>
+                  <h3 className="font-semibold mb-4">Install (one-time)</h3>
                   <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                    {setupTiers.map((tier) => (
+                    {installTierCards.map((tier) => (
                       <div key={tier.name} className="bg-slate-50 rounded-xl p-5 border border-green-100 flex flex-col">
                         <div className="flex justify-between items-start mb-2">
                           <span className="font-semibold">{tier.name}</span>
@@ -407,9 +396,9 @@ export default function PricingPage() {
                   </div>
                 </div>
                 <div>
-                  <h3 className="font-semibold mb-4">Monthly Plans</h3>
+                  <h3 className="font-semibold mb-4">Ongoing Options</h3>
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
-                    {monthlyTiers.map((tier) => (
+                    {ongoingOptions.map((tier) => (
                       <div
                         key={tier.name}
                         className={`bg-white border rounded-lg p-4 ${tier.highlighted ? 'border-green-200 bg-green-50' : ''}`}
@@ -419,22 +408,12 @@ export default function PricingPage() {
                           <span className="text-lg font-bold text-green-600">{tier.price}</span>
                         </div>
                         <FeatureList features={tier.features} size="xs" />
-                        {tier.name === 'Domination' && (
-                          <p className="text-xs text-muted-foreground mt-2">
-                            {dominationGeoNoteLead}{' '}
-                            <Link href={geoOffer.href} className="text-primary hover:underline">
-                              {dominationGeoNoteCta} {geoOffer.offerName}
-                            </Link>
-                            .
-                          </p>
-                        )}
                         <Button variant="outline" size="sm" className="w-full mt-3" onClick={() => pick(`Local SEO ${tier.serviceLabel}`)}>
                           Select
                         </Button>
                       </div>
                     ))}
                   </div>
-                  <p className="text-sm text-muted-foreground text-center mt-4">{multiLocationMonthlyNote}</p>
                 </div>
               </div>
             </ServiceCardShell>
@@ -648,7 +627,7 @@ export default function PricingPage() {
             </Badge>
             <h2 className="text-3xl md:text-4xl font-bold mb-4">See the Difference</h2>
             <p className="text-xl text-muted-foreground">
-              Compare our setup + monthly model to traditional agency retainers
+              Compare the install-first model to traditional agency retainers
             </p>
           </div>
 

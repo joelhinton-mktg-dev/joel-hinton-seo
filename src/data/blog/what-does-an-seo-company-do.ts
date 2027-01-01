@@ -1,5 +1,5 @@
 import { BlogPost } from '@/types/blog';
-import { localSeoLadderSummary } from '../pricing';
+import { offerLadderShort } from '../pricing';
 
 export const whatDoesAnSeoCompanyDoPost: BlogPost = {
   id: "what-does-an-seo-company-do",
@@ -97,7 +97,7 @@ If you would rather just see the list for your own business, get in touch and we
     { question: "Can I just do SEO myself?", answer: "Some of it, yes, especially the basics of your Google Business Profile and reviews. The harder parts, technical fixes, steady content, and reputation building, take time and know-how most owners do not have to spare. The real question is whether your hours are better spent running your business or learning SEO. For many owners, doing the easy local basics themselves and hiring out the rest is the practical middle ground." },
     { question: "How fast does an SEO company get results?", answer: "Slower than most owners expect and faster than skeptics claim. The early weeks go to fixing foundations that pay off later, so month one rarely shows much. Most local businesses start seeing meaningful movement in a few months, with the bigger gains compounding after that. Any company promising page one in thirty days is selling something, not doing the work." },
     { question: "Is SEO dead or evolving in 2026?", answer: "Evolving, significantly. The parts in decline: chasing single keyword rankings with thin content, buying low-quality links, and optimizing only for the blue links. The parts growing: being cited in AI answers, structured data that helps AI tools understand your business, complete profiles, and real reviews. For a local business, the evolution is mostly good news, because the signals that win in AI search are the same ones that always made sense locally." },
-    { question: "Is it worth paying someone for SEO?", answer: `For most local service businesses, yes, if the work is real and priced honestly. SEO builds an asset that compounds. Unlike ads, which stop producing the moment you stop paying, the rankings and citations you earn keep working. The catch is that the work has to be real, and a $200 per month package is almost never real SEO. Published monthly plans are ${localSeoLadderSummary}.` }
+    { question: "Is it worth paying someone for SEO?", answer: `For most local service businesses, yes, if the work is real and priced honestly. SEO builds an asset that compounds. Unlike ads, which stop producing the moment you stop paying, the rankings and citations you earn keep working. The catch is that the work has to be real, and a $200 per month package is almost never real SEO. ${offerLadderShort}` }
   ],
   readingTime: 9,
   seo: {

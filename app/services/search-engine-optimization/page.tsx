@@ -12,11 +12,11 @@ import ContactDialog from '../../../components/ContactDialog';
 import { useContactDialog } from '@/hooks/useContactDialog';
 import { businessTypes } from '@/types/contact-forms';
 import {
-  dominationGeoNoteCta,
-  dominationGeoNoteLead,
   geoOffer,
-  seoFoundation,
-  seoMonthlyTiers,
+  guidanceAttach,
+  installCard,
+  ongoingOptions,
+  pricingHref,
 } from '@/data/pricing';
 import {
   Search,
@@ -359,18 +359,20 @@ export default function SEOServicesPage() {
               </p>
             </div>
 
-            {/* SEO Foundation */}
+            {/* Install */}
             <div className="mb-16 max-w-2xl mx-auto">
               <Card className="card-professional border-primary/50">
                 <CardHeader className="text-center pb-6">
                   <Badge variant="secondary" className="w-fit mx-auto mb-4">One-Time Setup</Badge>
-                  <CardTitle className="text-2xl mb-2">SEO Foundation</CardTitle>
-                  <div className="text-4xl font-bold text-primary mb-2">{seoFoundation.price}</div>
+                  <CardTitle className="text-2xl mb-2">{installCard.name}</CardTitle>
+                  <div className="text-4xl font-bold text-primary mb-2">
+                    <Link href={pricingHref} className="hover:underline">See pricing</Link>
+                  </div>
                   <CardDescription className="text-muted-foreground">One-time investment</CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-4">
                   <ul className="space-y-3">
-                    {seoFoundation.features.map((feature) => (
+                    {installCard.features.map((feature) => (
                       <li key={feature} className="flex items-center gap-3">
                         <CheckCircle className="w-5 h-5 text-primary shrink-0" />
                         <span className="text-sm">{feature}</span>
@@ -379,31 +381,31 @@ export default function SEOServicesPage() {
                   </ul>
                   <Button
                     className="w-full mt-2"
-                    onClick={() => selectService(seoFoundation.serviceLabel)}
+                    onClick={() => selectService(installCard.serviceLabel)}
                   >
-                    Get Started - {seoFoundation.price}
+                    Get Started
                     <ArrowRight className="w-4 h-4 ml-2" />
                   </Button>
                 </CardContent>
               </Card>
             </div>
 
-            {/* Monthly Plans */}
+            {/* Ongoing Options */}
             <div className="max-w-4xl mx-auto">
               <div className="text-center mb-8">
-                <h3 className="text-2xl font-bold mb-2">Monthly Plans</h3>
-                <p className="text-muted-foreground">Ongoing optimization after foundation setup</p>
+                <h3 className="text-2xl font-bold mb-2">Ongoing Options</h3>
+                <p className="text-muted-foreground">Optional, after your install</p>
               </div>
 
               <div className="space-y-4">
-                {seoMonthlyTiers.map((tier) => (
+                {ongoingOptions.map((tier) => (
                   <div
                     key={tier.name}
                     className={`p-4 border rounded-lg ${tier.highlighted ? 'border-primary/30 bg-primary/5' : ''}`}
                   >
                     <div className="flex justify-between items-center mb-2">
                       <span className="font-semibold">{tier.name}</span>
-                      <span className="text-xl font-bold text-primary">{tier.price}</span>
+                      <Link href={pricingHref} className="text-xl font-bold text-primary hover:underline">See pricing</Link>
                     </div>
                     <ul className="text-sm text-muted-foreground space-y-1">
                       {tier.features.map((feature) => (
@@ -413,16 +415,7 @@ export default function SEOServicesPage() {
                         </li>
                       ))}
                     </ul>
-                    {tier.name === 'Domination' && (
-                      <p className="text-xs text-muted-foreground mt-2">
-                        {dominationGeoNoteLead}{' '}
-                        <Link href={geoOffer.href} className="text-primary hover:underline">
-                          {dominationGeoNoteCta} {geoOffer.offerName}
-                        </Link>
-                        .
-                      </p>
-                    )}
-                    <Button>
+                    <Button
                       size="sm"
                       className={`mt-3 ${tier.highlighted ? 'bg-primary hover:bg-primary/90 text-primary-foreground' : 'bg-primary/90 hover:bg-primary text-primary-foreground'}`}
                       onClick={() => {
@@ -622,7 +615,8 @@ export default function SEOServicesPage() {
                   What if I need ongoing SEO support?
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  Our Growth SEO plan includes automation systems and templates that handle ongoing optimization. For businesses needing custom support, we offer project-based work rather than open-ended retainers.
+                  Install buyers can add {guidanceAttach.name}, a monthly review of your queue and results while you keep running the system. If you are a mid-size or multi-location business and want it run for you, {geoOffer.offerName} is our done-for-you option. Current prices are on our{' '}
+                  <Link href={pricingHref} className="text-primary hover:underline">pricing page</Link>.
                 </AccordionContent>
               </AccordionItem>
 

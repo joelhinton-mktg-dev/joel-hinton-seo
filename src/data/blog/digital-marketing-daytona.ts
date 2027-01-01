@@ -1,5 +1,5 @@
 import { BlogPost } from '@/types/blog';
-import { localSeoLadderSummary, localSeoSetupSummary } from '../pricing';
+import { offerLadderShort } from '../pricing';
 
 export const digitalMarketingDaytonaPost: BlogPost = {
   id: 'digital-marketing-daytona-beach-local-businesses',
@@ -46,7 +46,7 @@ If you take one thing from this article: the free foundation comes before the pa
 
 ## How much does digital marketing cost in Daytona Beach?
 
-It depends on which parts of the stack you are running, but for a local service business here, honest ranges look like this: published monthly plans are ${localSeoLadderSummary}. Foundation setup is location-tiered: ${localSeoSetupSummary}. Paid ads are separate and depend on your budget and industry, with the ad spend on top of any management fee. Be suspicious of a very cheap all-in “digital marketing package,” under a few hundred a month usually means automated, low-quality work. We break the full picture down in [how much local SEO costs in Daytona Beach](https://aiogrowthseo.com/blog/how-much-does-local-seo-cost-daytona-beach), and our [pricing](https://aiogrowthseo.com/pricing) is public.
+It depends on which parts of the stack you are running. ${offerLadderShort} Paid ads are separate and depend on your budget and industry, with the ad spend on top of any management fee. Be suspicious of a very cheap all-in “digital marketing package,” under a few hundred a month usually means automated, low-quality work. We break the full picture down in [how much local SEO costs in Daytona Beach](https://aiogrowthseo.com/blog/how-much-does-local-seo-cost-daytona-beach), and our [pricing](https://aiogrowthseo.com/pricing) is public.
 
 ## Do I need an agency, or can I start myself?
 
@@ -84,7 +84,7 @@ We will tell you honestly what your business needs, in what order, and what to s
     },
     {
       question: 'How much does digital marketing cost in Daytona Beach?',
-      answer: `Published monthly plans are ${localSeoLadderSummary}. Foundation setup is location-tiered: ${localSeoSetupSummary}. Paid ad spend is separate and on top. Be wary of very cheap all-in packages, which usually mean automated, low-quality work.`,
+      answer: `${offerLadderShort} Paid ad spend is separate and on top. Be wary of very cheap all-in packages, which usually mean automated, low-quality work.`,
     },
     {
       question: 'Can I do digital marketing myself?',

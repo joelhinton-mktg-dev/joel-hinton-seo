@@ -5,13 +5,13 @@ export const metadata: Metadata = {
     default: 'SEO Pricing — Simple, Transparent, No Lock-Ins',
     template: '%s | AIO Growth SEO',
   },
-  description: 'Flat setup fees and clear monthly rates. No long-term lock-ins, no surprise invoices. See exactly what you get and what it costs.',
+  description: 'A one-time install, optional monthly guidance, and a done-for-you option. No surprise invoices. See exactly what you get and what it costs.',
   alternates: {
     canonical: 'https://aiogrowthseo.com/pricing',
   },
   openGraph: {
     title: 'SEO Pricing — Simple, Transparent, No Lock-Ins',
-    description: 'Flat setup fees and clear monthly rates. No long-term lock-ins, no surprise invoices. See exactly what you get and what it costs.',
+    description: 'A one-time install, optional monthly guidance, and a done-for-you option. No surprise invoices. See exactly what you get and what it costs.',
     url: 'https://aiogrowthseo.com/pricing',
     type: 'website',
   },

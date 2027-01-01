@@ -1,5 +1,5 @@
 import { BlogPost } from '@/types/blog';
-import { localSeoLadderSummary, localSeoSetupSummary } from '../pricing';
+import { offerLadderShort, offerLadderShortMd } from '../pricing';
 
 export const ormondAffluentMarketPost: BlogPost = {
   id: "marketing-ormond-beach-affluent-market",
@@ -38,7 +38,7 @@ Reviews matter everywhere, but they matter more when the buyer is deliberately c
 
 ## What marketing costs in Ormond Beach
 
-Ormond is a more affluent market than Daytona proper, but the competition for local search is still manageable for a focused effort, so pricing reflects the actual market, not a big-city rate card. Published monthly plans are ${localSeoLadderSummary}. Foundation setup is location-tiered: ${localSeoSetupSummary}. Medical, dental, legal, and financial services win here on content depth, not a big-city rate. The full breakdown is on our [pricing page](https://aiogrowthseo.com/pricing).
+Ormond is a more affluent market than Daytona proper, but the competition for local search is still manageable for a focused effort, so pricing reflects the actual market, not a big-city rate card. ${offerLadderShortMd} Medical, dental, legal, and financial services win here on content depth, not a big-city rate.
 
 ## Market to Ormond the way its buyers actually buy
 
@@ -72,7 +72,7 @@ We build Ormond marketing around how affluent, research-heavy buyers actually de
     },
     {
       question: "What should marketing cost in Ormond Beach?",
-      answer: `Published monthly plans are ${localSeoLadderSummary}. Foundation setup is location-tiered: ${localSeoSetupSummary}. Credibility-driven categories like medical, legal, and financial win on content depth. We price for the Volusia market, not a big-city rate.`,
+      answer: `${offerLadderShort} Credibility-driven categories like medical, legal, and financial win on content depth. We price for the Volusia market, not a big-city rate.`,
     }
   ],
   readingTime: 5,
