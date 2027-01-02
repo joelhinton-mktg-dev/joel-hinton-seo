@@ -151,6 +151,21 @@ export const trackPrimaryCtaClick = (params: {
   });
 };
 
+export type RoadmapFunnelEvent =
+  | 'quiz_start'
+  | 'quiz_complete'
+  | 'segment_shown'
+  | 'video_play'
+  | 'booking_click';
+
+/** /roadmap quiz + result funnel events. GA4 records them once matching GTM custom-event triggers exist. */
+export const trackRoadmapEvent = (
+  event: RoadmapFunnelEvent,
+  params: Record<string, string> = {},
+): void => {
+  pushToDataLayer({ event, funnel: 'roadmap', ...params });
+};
+
 /**
  * Fire Meta Pixel Lead + GTM dataLayer Lead event.
  * Safe when the pixel is not installed yet (no-ops until Samantha's dataset is wired).

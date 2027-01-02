@@ -16,6 +16,7 @@ module.exports = {
     '/twitter-image',
     '/lp/free-seo-audit',
     '/lp/local-seo-offer',
+    '/roadmap/result',
     '/areas-we-serve/debary',
     '/tools',
   ],
