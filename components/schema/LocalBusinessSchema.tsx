@@ -5,7 +5,7 @@ const LocalBusinessSchema = () => {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "AIO Growth SEO",
-    "description": "Psychology-driven SEO and digital marketing services for businesses in Volusia & Flagler Counties, Central Florida",
+    "description": "Psychology-driven SEO and AI search services for businesses in Volusia & Flagler Counties, Central Florida",
     "url": "https://aiogrowthseo.com",
     "telephone": SITE_PHONE_TEL,
     "email": SITE_EMAIL,

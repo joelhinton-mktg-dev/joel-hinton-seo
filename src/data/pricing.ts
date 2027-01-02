@@ -410,5 +410,6 @@ export function localSeoPublishedPricingBody(marketLead: string): string {
 /** Service-card price slots outside /pricing: offer shape, no figure. */
 export const seoCardPrice = 'One-time install, see pricing';
 export const localSeoCardPrice = seoCardPrice;
-export const ecommerceCardPrice = `${ecommerceMonthlyTiers[0].price} to ${ecommerceMonthlyTiers[1].price}`;
-export const leadGenCardPrice = funnelSprintOffer.ongoingTiers[0].price;
+export const geoCardPrice = 'Done for you, see pricing';
+export const ecommerceCardPrice = 'Monthly plans, see pricing';
+export const leadGenCardPrice = 'Pay for leads, see pricing';
