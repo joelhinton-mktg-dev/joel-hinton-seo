@@ -2,6 +2,7 @@ import {
   agenticOffer,
   customToolsOffer,
   ecommerceCardPrice,
+  geoCardPrice,
   geoOffer,
   leadGenCardPrice,
   localSeoCardPrice,
@@ -53,14 +54,14 @@ export const serviceCards = [
   {
     id: 'geo-optimization',
     title: 'GEO Optimization',
-    subtitle: `${geoOffer.offerName}: ${geoOffer.price}`,
+    subtitle: geoOffer.offerName,
     hubSubtitle: 'AI search ready',
     description:
       'Prepare for the future of search. Optimize your content for AI assistants, ChatGPT, and generative search engines that are changing how people find businesses.',
     hubDescription:
       'Show up in AI-generated answers from ChatGPT, Google AI Overviews, and voice search. Generative Engine Optimization is how you get cited — not just ranked.',
     features: ['AI search optimization', 'Answer Engine Optimization', 'Structured data', 'Entity optimization'],
-    price: geoOffer.price,
+    price: geoCardPrice,
     href: geoOffer.href,
     accent: 'purple',
   },

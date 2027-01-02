@@ -24,9 +24,9 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: 'Daytona Beach SEO & AI Search | AIO Growth SEO',
-  description: 'Daytona Beach SEO for Volusia and Flagler service businesses. Show up in Google, the map pack, and AI answers. Month-to-month, no contracts.',
-  keywords: ['Daytona Beach SEO', 'Daytona Beach search engine optimization', 'Central Florida SEO', 'Volusia County digital marketing', 'Flagler County SEO', 'local SEO', 'psychology-driven marketing'],
+  title: 'Daytona Beach SEO Agency - Local SEO & AI Search | AIO',
+  description: 'AIO Growth SEO is a Daytona Beach SEO agency for local service businesses. Local SEO and AI search, published pricing, no long-term contracts.',
+  keywords: ['Daytona Beach SEO', 'Daytona Beach search engine optimization', 'Central Florida SEO', 'Flagler County SEO', 'local SEO', 'psychology-driven marketing'],
   robots: {
     index: true,
     follow: true,
@@ -35,8 +35,8 @@ export const metadata: Metadata = {
     canonical: 'https://aiogrowthseo.com',
   },
   openGraph: {
-    title: 'Daytona Beach SEO & AI Search | AIO Growth SEO',
-    description: 'Daytona Beach SEO for Volusia and Flagler Counties. Local SEO, GEO optimization, lead generation, and measurable growth.',
+    title: 'Daytona Beach SEO Agency - Local SEO & AI Search | AIO',
+    description: 'AIO Growth SEO is a Daytona Beach SEO agency for local service businesses. Local SEO and AI search, published pricing, no long-term contracts.',
     type: 'website',
     url: 'https://aiogrowthseo.com',
   },
@@ -137,7 +137,7 @@ const homeFaqs = [
 const homePageSchema = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: 'Daytona Beach SEO & AI Search | AIO Growth SEO',
+  name: 'Daytona Beach SEO Agency - Local SEO & AI Search | AIO',
   url: 'https://aiogrowthseo.com',
   dateModified: '2026-12-27T10:00:00Z',
 };
@@ -244,6 +244,14 @@ export default function HomePage() {
               honest comparison of Daytona Beach SEO companies
             </Link>
             .
+          </p>
+          <p className="text-lg text-muted-foreground leading-relaxed">
+            And if you want the picture at city level, our{' '}
+            <Link href="/areas-we-serve/daytona-beach" className="text-primary underline hover:text-primary/80">
+              digital marketing in Daytona Beach
+            </Link>{' '}
+            page covers how local search plays out across the neighborhoods, beachside and mainland,
+            and the event seasons that move it.
           </p>
         </div>
       </section>
