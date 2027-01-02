@@ -46,6 +46,8 @@ import { geoPricingExplainedPost } from './blog/geo-pricing-explained';
 import { geoForB2bLocalBusinessPost } from './blog/geo-for-b2b-local-business';
 import { geoForMultiLocationBusinessPost } from './blog/geo-for-multi-location-business';
 import { bestSeoCompaniesDaytonaBeachPost } from './blog/best-seo-companies-daytona-beach';
+import { volusiaRoofingGoogleProfileScanPost } from './blog/volusia-roofing-google-profile-scan';
+import { volusiaSpringReadinessScanPost } from './blog/volusia-spring-readiness-scan';
 
 const legacyBlogPosts: BlogPost[] = [
   {
@@ -1221,5 +1223,7 @@ export const blogPosts: BlogPost[] = [
   geoForB2bLocalBusinessPost,
   geoForMultiLocationBusinessPost,
   bestSeoCompaniesDaytonaBeachPost,
+  volusiaRoofingGoogleProfileScanPost,
+  volusiaSpringReadinessScanPost,
   ...localClusterPosts,
 ];

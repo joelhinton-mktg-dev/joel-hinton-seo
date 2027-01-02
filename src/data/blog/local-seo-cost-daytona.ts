@@ -1,5 +1,5 @@
 import { BlogPost } from '@/types/blog';
-import { localSeoLadderSummary, localSeoSetupSummary } from '../pricing';
+import { offerLadderShort, offerLadderShortMd, offerStructureRows } from '../pricing';
 
 export const localSeoCostDaytonaPost: BlogPost = {
   id: "how-much-does-local-seo-cost-daytona-beach",
@@ -8,7 +8,7 @@ export const localSeoCostDaytonaPost: BlogPost = {
   excerpt: "Real local SEO pricing for Daytona Beach businesses: honest monthly and setup ranges, what actually drives the cost, whether you can do it yourself.",
   content: `## How much should local SEO cost?
 
-> **TL;DR: **Published monthly plans are ${localSeoLadderSummary}. Foundation setup is location-tiered: ${localSeoSetupSummary}. National averages run wider ($500 to $3,000 a month, with most small businesses near $1,000) because they lump every market together. Where you land depends on how many services and cities you need to rank in, and the current state of your website and profile. The one number to be suspicious of is a very cheap one: a $150 to $300 a month “package” almost always means automated work or spam that can hurt your site.
+> **TL;DR: **${offerLadderShortMd} National averages run wider ($500 to $3,000 a month, with most small businesses near $1,000) because they lump every market together. Where you land depends on how many services and cities you need to rank in, and the current state of your website and profile. The one number to be suspicious of is a very cheap one: a $150 to $300 a month “package” almost always means automated work or spam that can hurt your site.
 
 Pricing also shifts by market size. A campaign in Daytona Beach proper sits at the higher end of these ranges because the competition is real. Smaller Volusia markets like [Holly Hill](/areas-we-serve/holly-hill) and [New Smyrna Beach](/areas-we-serve/new-smyrna-beach) often need less to win — lower competition means fundamentals move faster and you don't need to outspend a deep field. [Palm Coast](/areas-we-serve/palm-coast) in Flagler County sits in between: growing fast but still early enough that a focused campaign can own its category.
 
@@ -18,16 +18,16 @@ If you have searched this, you have probably seen prices anywhere from $300 to $
 
 Let us start with the honest national picture, then narrow it to here. Across the industry, [WebFX's 2026 pricing research](https://www.webfx.com/local-seo/pricing/) puts local SEO at roughly $500 to $3,000 a month, with many small businesses around $1,000 and larger or more competitive programs above $5,000. Other 2026 guides land in the same territory, most cluster local service businesses in the $1,000 to $4,000 range. The spread is real because “local SEO” covers everything from a one-location shop to a multi-city contractor.
 
-For a local service business in Daytona Beach and Volusia County specifically, here is what honest pricing looks like, including ours:
+For a local service business in Daytona Beach and Volusia County specifically, here is how we structure ours:
 
-| What you're paying for | Published plans |
+| What you're paying for | How we structure it |
 | --- | --- |
-| One-time setup / onboarding | ${localSeoSetupSummary} |
-| Ongoing monthly work | ${localSeoLadderSummary} |
+| One-time setup / onboarding | ${offerStructureRows.setup} |
+| Ongoing monthly work | ${offerStructureRows.ongoing} |
 
-Representative ranges for local SEO in the Daytona / Volusia market, including AIO Growth SEO's own pricing. Scope determines where you land.
+How AIO Growth SEO structures local SEO for the Daytona / Volusia market. Current figures are on our [pricing page](/pricing). Scope determines where you land.
 
-Notice this sits at or below the national average, not above it. A single-location business targeting one city sits at the lower end. A contractor covering several Volusia cities with multiple services sits higher. What you should never accept is a price with no explanation of what it buys. Our full [pricing](https://aiogrowthseo.com/pricing) is public for exactly that reason. The same tiers apply across our [local SEO services in Volusia County](https://aiogrowthseo.com/services/local-seo).
+A single-location business targeting one city sits at the lower end. A contractor covering several Volusia cities with multiple services sits higher. What you should never accept is a price with no explanation of what it buys. Our full [pricing](https://aiogrowthseo.com/pricing) is public for exactly that reason. The same structure applies across our [local SEO services in Volusia County](https://aiogrowthseo.com/services/local-seo).
 
 ## What determines where you land in that range?
 
@@ -51,6 +51,8 @@ This is the question behind the question. Search this topic and one of the top r
 
 The math makes it clear. If a “package” costs less than a few hours of skilled work per month, you are not getting a few hours of skilled work. You are getting automation, and Google has gotten very good at ignoring or penalizing automated tactics. Cheap SEO is not a bargain; it is often a cleanup bill waiting to happen. Be equally wary of the opposite red flag: anyone guaranteeing a number-one ranking, which [Google itself says](https://developers.google.com/search/docs/essentials/spam-policies) no one can promise. We cover how to vet a provider in our guide to [choosing a Daytona SEO company](https://aiogrowthseo.com/blog/how-to-choose-daytona-beach-seo-company).
 
+To see what other local firms publish, read our [comparison of Daytona Beach SEO companies](https://aiogrowthseo.com/blog/best-seo-companies-daytona-beach).
+
 ## Is local SEO worth the cost?
 
 For most [local service businesses](https://aiogrowthseo.com/blog/seo-for-home-service-businesses-daytona), yes, if the work is real, because it builds an asset you own. Unlike ads, which stop the moment you stop paying, the profile, reviews, rankings, and content you build keep working month after month. A single position in the Daytona map pack, in a market where every home is a recurring customer through long Florida summers, pays for itself many times over. The question is never really “is SEO worth it,” it is “is this provider doing real work at a fair price.” Get that right and the return follows.
@@ -65,7 +67,7 @@ We will look at how many services and cities you need to cover, tell you honestl
   category: "Local SEO",
   tags: ['Local SEO', 'Pricing', 'Daytona Beach', 'Small Business'],
   faqs: [
-    { question: "How much does local SEO cost per month in Daytona Beach?", answer: `Published monthly plans are ${localSeoLadderSummary}. Foundation setup is location-tiered: ${localSeoSetupSummary}. Where you land depends on how many services and cities you need to cover.` },
+    { question: "How much does local SEO cost per month in Daytona Beach?", answer: `${offerLadderShort} Where you land depends on how many services and cities you need to cover.` },
     { question: "Why do local SEO prices range so widely?", answer: "Because “local SEO” covers everything from a single-location shop to a multi-city contractor. National guides quote $300 to $5,000+ because they average all of it together. Scope is what determines your real number." },
     { question: "Can I do local SEO myself?", answer: "You can do the foundation yourself: claim and complete your Google Business Profile, gather and respond to reviews, keep your business data consistent, and add photos. Most owners hit a ceiling at per-city pages, link building, and diagnosing plateaus, which is what an agency is for." },
     { question: "Is cheap local SEO a good deal?", answer: "Rarely. A $150 to $300 a month package almost always means automated work or link spam that can harm your site. Real local SEO takes real hours from a person who knows your market, so a suspiciously low price usually signals low-quality or risky work." },

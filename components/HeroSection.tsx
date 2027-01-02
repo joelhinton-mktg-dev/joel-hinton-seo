@@ -99,27 +99,25 @@ const HeroSection = () => {
           <div className="inline-flex items-center gap-2 bg-card border border-border rounded-full px-6 py-3 mb-8 card-professional hover-lift transition-all duration-300">
             <Brain className="w-5 h-5 text-primary" />
             <span className="text-sm font-medium text-muted-foreground">
-              Central Florida's SEO & GEO Optimization Experts
+              Local SEO and AI Search, Based in Daytona Beach
             </span>
             <TrendingUp className="w-4 h-4 text-secondary" />
           </div>
 
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold leading-tight mb-8 fade-in">
-            <span className="gradient-text">Daytona Beach SEO Company</span>
-            <span className="text-foreground"> — Local Search</span>
+            <span className="gradient-text">Daytona Beach SEO</span>
             <br />
             <span className="text-foreground"> That Gets You </span>
             <span className="gradient-text">Found</span>
           </h1>
 
           <p className="text-xl md:text-2xl text-muted-foreground mb-4 max-w-4xl mx-auto slide-up" style={{ animationDelay: "100ms" }}>
-            Dominate Google <strong className="text-secondary-text">AND</strong> AI search results. As a Daytona Beach SEO company, we help Central Florida businesses
-            get found by customers searching on Google, ChatGPT, and voice assistants.
+            Dominate Google <strong className="text-secondary-text">AND</strong> AI search results. We do SEO for Daytona Beach businesses that want
+            to be found by customers searching on Google, ChatGPT, and voice assistants.
           </p>
 
           <p className="text-lg text-muted-foreground mb-12 max-w-3xl mx-auto slide-up" style={{ animationDelay: "200ms" }}>
-            Serving Volusia and Flagler Counties. No long-term contracts.
-            Just measurable results that turn search visibility into profit.
+            AIO Growth SEO is a Daytona Beach SEO company for local service businesses in Volusia and Flagler Counties. Local SEO, AI search visibility, and lead generation, with published pricing and no long-term contracts.
           </p>
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-16 slide-up" style={{ animationDelay: "300ms" }}>

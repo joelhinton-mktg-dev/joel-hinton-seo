@@ -1,5 +1,5 @@
 import { BlogPost } from '@/types/blog';
-import { localSeoLadderSummary, localSeoSetupSummary } from '../pricing';
+import { offerLadderShort, offerLadderShortMd } from '../pricing';
 
 export const portOrangeLocalMarketingPost: BlogPost = {
   id: "digital-marketing-port-orange-local-businesses",
@@ -19,7 +19,7 @@ Port Orange is a residential, family-oriented suburb, and that changes the marke
 ## Local knowledge vs. a pin on a service map
 
 Here is something the search results reveal that most business owners never notice. Search “digital marketing Port Orange” and alongside the genuinely local providers you will find agencies based in Orlando, Jacksonville, and Tampa, listing Port Orange as one stop on a service-area map that spans half of Florida. To them, Port Orange is a keyword, not a place. They do not know that Port Orange searches behave differently than Daytona or Orlando searches, that the community skews toward families and long-term residents, or how local word of mouth actually moves here. They run the same playbook they run everywhere and hope it sticks.
-That is the real disadvantage of distance. A marketer who knows Port Orange builds for the actual community, one who treats it as a pin builds a template with the city name dropped in. In a market where trust and local reputation drive decisions, that difference shows up in results. We are based right next door in Daytona Beach and treat Port Orange as a real market, not a drop-in, which is the foundation of our [Port Orange local SEO](https://aiogrowthseo.com/areas-we-serve/port-orange).
+That is the real disadvantage of distance. A marketer who knows Port Orange builds for the actual community, one who treats it as a pin builds a template with the city name dropped in. In a market where trust and local reputation drive decisions, that difference shows up in results. We are based right next door in Daytona Beach and treat Port Orange as a real market, not a drop-in, which is the foundation of our [local SEO services in Port Orange](https://aiogrowthseo.com/areas-we-serve/port-orange).
 
 ## What “knowing Port Orange” actually changes
 
@@ -39,7 +39,7 @@ In a settled suburb like Port Orange, reputation travels. A neighbor's recommend
 
 ## What does marketing cost in Port Orange?
 
-Port Orange is a Volusia market, and pricing should reflect that, not an Orlando or Tampa rate card imported by a distant agency. Published monthly plans are ${localSeoLadderSummary}. Foundation setup is location-tiered: ${localSeoSetupSummary}. Be wary of a suspiciously cheap package (automated, low-quality work) and equally wary of big-city pricing that does not match this market. The full breakdown is on our [pricing page](https://aiogrowthseo.com/pricing), and if you are weighing providers, our guide to [choosing a local SEO company](https://aiogrowthseo.com/blog/how-to-choose-daytona-beach-seo-company) covers what to look for.
+Port Orange is a Volusia market, and pricing should reflect that, not an Orlando or Tampa rate card imported by a distant agency. ${offerLadderShortMd} Be wary of a suspiciously cheap package (automated, low-quality work) and equally wary of big-city pricing that does not match this market. If you are weighing providers, our guide to [choosing a local SEO company](https://aiogrowthseo.com/blog/how-to-choose-daytona-beach-seo-company) covers what to look for.
 
 ## Work with a marketing team that actually knows Port Orange
 
@@ -47,7 +47,7 @@ We are based next door in Daytona Beach and build Port Orange marketing for the 
 `,
   author: 'Joel Hinton',
   publishDate: "2026-10-15T10:00:00Z",
-  lastModified: "2026-10-15T10:00:00Z",
+  lastModified: "2026-12-27T10:00:00Z",
   category: 'Local SEO',
   tags: ["Local SEO", "Digital Marketing", "Port Orange", "Volusia County"],
   featuredImage: '/images/blog/port-orange-local-marketing.jpg',
@@ -73,7 +73,7 @@ We are based next door in Daytona Beach and build Port Orange marketing for the 
     },
     {
       question: "What should marketing cost in Port Orange?",
-      answer: `Published monthly plans are ${localSeoLadderSummary}. Foundation setup is location-tiered: ${localSeoSetupSummary}. It is a Volusia market, so be wary both of suspiciously cheap automated packages and of big-city pricing imported by out-of-town agencies.`,
+      answer: `${offerLadderShort} It is a Volusia market, so be wary both of suspiciously cheap automated packages and of big-city pricing imported by out-of-town agencies.`,
     }
   ],
   readingTime: 6,

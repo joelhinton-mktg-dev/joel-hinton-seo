@@ -18,13 +18,12 @@ import ContactDialog from '../../../components/ContactDialog';
 import { useContactDialog } from '@/hooks/useContactDialog';
 import { businessTypes } from '@/types/contact-forms';
 import {
-  dominationGeoNoteCta,
-  dominationGeoNoteLead,
   geoOffer,
-  localSeoLadderSummary,
-  monthlyTiers,
-  multiLocationMonthlyNote,
-  setupTiers,
+  installOffer,
+  installTierCards,
+  offerLadderProse,
+  ongoingOptions,
+  pricingHref,
 } from '@/data/pricing';
 import { SITE_PHONE, SITE_PHONE_TEL } from '@/data/site';
 
@@ -236,7 +235,7 @@ const faqSchema = {
     },
     {
       question: 'How much does local SEO cost in Volusia County?',
-      answer: `For most Volusia County service businesses, published monthly plans are ${localSeoLadderSummary} depending on how many cities you are targeting and how competitive your category is. Holly Hill and DeLand are less expensive to rank in than Daytona Beach proper. We have a full breakdown of what drives the cost on our pricing page and a detailed guide to local SEO cost in Daytona Beach.`,
+      answer: `${offerLadderProse} Scope depends on how many cities you are targeting and how competitive your category is. Holly Hill and DeLand are less expensive to rank in than Daytona Beach proper. We have a full breakdown of what drives the cost on our pricing page and a detailed guide to local SEO cost in Daytona Beach.`,
     },
     ...peopleAlsoAskFaqs,
   ].map((faq) => ({
@@ -255,7 +254,7 @@ export default function LocalSEOPage() {
   return (
     <>
       <CoreServiceSchema
-        name="Local SEO Services in Daytona Beach, Florida — Volusia County"
+        name="Local SEO Services in Daytona Beach, Florida (Volusia County)"
         description="Local SEO for Daytona Beach and Volusia County businesses. Map pack rankings, GBP optimization, and content that gets you found. Month-to-month, no contracts."
         url="https://aiogrowthseo.com/services/local-seo"
       />
@@ -278,12 +277,16 @@ export default function LocalSEOPage() {
             <div className="text-center mb-16">
               <Badge variant="secondary" className="mb-6 px-4 py-2 text-sm">
                 <MapPin className="w-4 h-4 mr-2" />
-                Volusia & Flagler County Experts
+                Serving Volusia & Flagler Counties
               </Badge>
 
               <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-6">
                 Local SEO Services for <span className="gradient-text">Daytona Beach</span> and Volusia County Businesses
               </h1>
+
+              <p className="text-xl text-foreground max-w-3xl mx-auto mb-6">
+                Local SEO services in Daytona Beach help a local business show up in Google&apos;s map pack and in the regular results when nearby customers search for what it sells. AIO Growth SEO provides them from Daytona Beach for businesses across Volusia and Flagler Counties: Google Business Profile optimization, review management, local citations, town and service pages, and weekly tracking of what AI search tools say about your business.
+              </p>
 
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-8">
                 AIO Growth provides local SEO services in Daytona Beach and across Volusia County, built to turn map pack and organic rankings into booked calls. When someone searches &quot;[your service] near me&quot; in{' '}
@@ -342,17 +345,98 @@ export default function LocalSEOPage() {
           </div>
         </section>
 
+        {/* Direct answers: the questions buyers type, answered in passages that stand alone */}
+        <section className="py-24 px-4 bg-background">
+          <div className="container mx-auto max-w-4xl">
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
+              What do local SEO services include?
+            </h2>
+            <p className="text-lg text-muted-foreground mb-12">
+              A claimed and complete Google Business Profile with the right category and every service listed. A page for each service and each town you serve. Reviews asked for after every job and answered. Listings with the same name, address, and phone number everywhere they appear. And reporting that ties rankings to calls.
+            </p>
+
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
+              How much do local SEO services cost in Daytona Beach?
+            </h2>
+            <p className="text-lg text-muted-foreground mb-12">
+              Our default offer is the {installOffer.name}, a one-time build scoped to your business. We set up the system on your accounts, do the groundwork, train you to run it, and hand it over. Mid-size and multi-location businesses that want it run for them choose {geoOffer.offerName}, our done-for-you service. Current prices are on our{' '}
+              <Link href={pricingHref} className="text-primary hover:underline">pricing page</Link>.
+            </p>
+
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
+              How long does local SEO take to work?
+            </h2>
+            <p className="text-lg text-muted-foreground">
+              Most businesses see first movement in 30 to 60 days, and Google Business Profile fixes can show within two weeks. Map pack rankings usually take three to six months in competitive categories, and less in smaller towns like Holly Hill or DeLand. We report rankings and calls every month, so you can see the movement as it happens.
+            </p>
+          </div>
+        </section>
+
+        {/* Facts block: what an AI answer needs to cite this page */}
+        <section className="py-24 px-4 bg-gradient-subtle">
+          <div className="container mx-auto max-w-6xl">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl md:text-5xl font-bold mb-6">
+                Local SEO in Daytona Beach: <span className="gradient-text">The Facts</span>
+              </h2>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+              <Card className="card-professional">
+                <CardHeader>
+                  <CardTitle>Services offered</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">
+                    Local SEO, Google Business Profile optimization, review management, local citation building, GEO and AI search visibility, and town and service pages, run as one measured service.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="card-professional">
+                <CardHeader>
+                  <CardTitle>Service area</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">
+                    Based in Daytona Beach, serving Volusia and Flagler Counties: Ormond Beach, Port Orange, New Smyrna Beach, Palm Coast, DeLand, Sanford, Holly Hill, DeBary, and the towns around them.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="card-professional">
+                <CardHeader>
+                  <CardTitle>Who it is for</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">
+                    Owner-led local service businesses: home services, healthcare and dental, legal, restaurants and hospitality, real estate, and professional services that depend on nearby customers finding them first.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card className="card-professional">
+                <CardHeader>
+                  <CardTitle>What it costs</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">
+                    The {installOffer.name} is a one-time build. {geoOffer.offerName} is the done-for-you option for mid-size and multi-location businesses. Current prices are on our{' '}
+                    <Link href={pricingHref} className="text-primary hover:underline">pricing page</Link>.
+                  </p>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+
         {/* What is Local SEO */}
         <section className="py-24 px-4 bg-background">
           <div className="container mx-auto max-w-6xl">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
               <div>
                 <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-6">
-                  Why <span className="gradient-text">Local SEO</span> Matters for Central Florida Businesses
+                  How <span className="gradient-text">Daytona Local SEO</span> Works
                 </h2>
                 <p className="text-lg text-muted-foreground mb-6">
-                  Most Daytona Beach businesses that struggle with local search have the same problem — their website and Google Business Profile are either incomplete or optimized for the wrong signals. When potential customers search for services in Volusia or Flagler County — including{' '}
-                  <Link href="/blog/local-seo-hvac-plumbing-volusia-county" className="text-primary hover:underline">local SEO for contractors in Volusia County</Link> — Local SEO determines whether they find you or your competitors.
+                  Most Daytona Beach businesses that struggle with local search have the same problem: their website and Google Business Profile are either incomplete or built around the wrong signals. Daytona local SEO fixes both, so you show up when someone nearby searches for what you sell. For trades, we cover the specifics in our guide to{' '}
+                  <Link href="/blog/local-seo-hvac-plumbing-volusia-county" className="text-primary hover:underline">local SEO for contractors in Volusia County</Link>.
                 </p>
                 <div className="space-y-4">
                   <div className="flex items-start gap-3">
@@ -360,7 +444,7 @@ export default function LocalSEOPage() {
                     <div>
                       <h4 className="font-semibold text-foreground">Google Map Pack Visibility</h4>
                       <p className="text-muted-foreground text-sm">
-                        Appear in the top 3 local results when customers search &quot;near me&quot; — understanding{' '}
+                        Appear in the top 3 local results when customers search &quot;near me.&quot; Understanding{' '}
                         <Link href="/blog/how-google-local-pack-works-2026" className="text-primary hover:underline">how the Google Local Pack works</Link>{' '}
                         is the foundation of every campaign we run.
                       </p>
@@ -394,22 +478,39 @@ export default function LocalSEOPage() {
 
               <Card className="bg-gradient-to-br from-green-50 to-emerald-50 border-green-200">
                 <CardHeader>
-                  <CardTitle className="text-2xl text-center">Local SEO Impact</CardTitle>
+                  <CardTitle className="text-2xl text-center">What Decides Local Rankings in Daytona</CardTitle>
+                  <CardDescription className="text-center">
+                    Google names three factors in{' '}
+                    <a href="https://support.google.com/business/answer/7091" className="text-primary hover:underline">
+                      its own local ranking guide
+                    </a>
+                    . Here is what each one means on this side of Volusia County.
+                  </CardDescription>
                 </CardHeader>
                 <CardContent className="space-y-6">
-                  <div className="text-center">
-                    <div className="text-5xl font-bold text-green-600 mb-2">76%</div>
-                    <p className="text-muted-foreground">of people who search locally visit a business within 24 hours</p>
+                  <div>
+                    <h3 className="text-xl font-bold text-green-600 mb-2">Relevance</h3>
+                    <p className="text-muted-foreground">
+                      How well your profile matches the search. The right category, a full service list, and
+                      pages that name the job. &quot;AC repair in Port Orange&quot; beats &quot;comfort you can trust.&quot;
+                    </p>
                   </div>
                   <Separator />
-                  <div className="text-center">
-                    <div className="text-5xl font-bold text-green-600 mb-2">28%</div>
-                    <p className="text-muted-foreground">of local searches result in a purchase</p>
+                  <div>
+                    <h3 className="text-xl font-bold text-green-600 mb-2">Distance</h3>
+                    <p className="text-muted-foreground">
+                      How far you are from the person searching. A shop on Beach Street and one near LPGA
+                      Boulevard see different results for the same words. You cannot move your building, but
+                      honest town pages help you compete in the regular results further out.
+                    </p>
                   </div>
                   <Separator />
-                  <div className="text-center">
-                    <div className="text-5xl font-bold text-green-600 mb-2">46%</div>
-                    <p className="text-muted-foreground">of all Google searches have local intent</p>
+                  <div>
+                    <h3 className="text-xl font-bold text-green-600 mb-2">Prominence</h3>
+                    <p className="text-muted-foreground">
+                      How well known you are. Google counts links to your site and how many reviews you have,
+                      so steady reviews and real local mentions matter more than a one-time push.
+                    </p>
                   </div>
                 </CardContent>
               </Card>
@@ -549,19 +650,21 @@ export default function LocalSEOPage() {
                 Local SEO <span className="gradient-text">Pricing</span>
               </h2>
               <p className="text-xl text-muted-foreground max-w-3xl mx-auto">
-                Transparent pricing with no hidden fees. Build your local presence once, then maintain momentum.
+                Transparent pricing with no hidden fees. Start with a one-time install; ongoing options are optional.
               </p>
             </div>
 
             <div className="mb-16">
-              <h3 className="text-2xl font-bold text-center mb-8">Foundation Setup</h3>
+              <h3 className="text-2xl font-bold text-center mb-8">Install (one-time)</h3>
               <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-                {setupTiers.map((tier) => (
+                {installTierCards.map((tier) => (
                   <Card key={tier.name} className="card-professional border-green-200 flex flex-col h-full">
                     <CardHeader className="text-center">
                       <Badge variant="secondary" className="w-fit mx-auto mb-4">One-Time Setup</Badge>
                       <CardTitle className="text-2xl">{tier.name}</CardTitle>
-                      <div className="text-4xl font-bold text-green-600 mt-2">{tier.price}</div>
+                      <div className="text-4xl font-bold text-green-600 mt-2">
+                        <Link href={pricingHref} className="hover:underline">See pricing</Link>
+                      </div>
                       <CardDescription>One-time investment</CardDescription>
                     </CardHeader>
                     <CardContent className="space-y-4 flex flex-col flex-1">
@@ -583,31 +686,22 @@ export default function LocalSEOPage() {
             </div>
 
             <div className="max-w-4xl mx-auto">
-              <h3 className="text-2xl font-bold text-center mb-8">Monthly Plans</h3>
+              <h3 className="text-2xl font-bold text-center mb-8">Ongoing Options</h3>
               <div className="space-y-4">
-                {monthlyTiers.map((tier) => (
+                {ongoingOptions.map((tier) => (
                   <div
                     key={tier.name}
                     className={`p-4 border rounded-lg ${tier.highlighted ? 'border-green-200 bg-green-50' : ''}`}
                   >
                     <div className="flex justify-between items-center mb-2">
                       <span className="font-semibold">{tier.name}</span>
-                      <span className="text-xl font-bold text-green-600">{tier.price}</span>
+                      <Link href={pricingHref} className="text-xl font-bold text-green-600 hover:underline">See pricing</Link>
                     </div>
                     <ul className="text-sm text-muted-foreground space-y-1">
                       {tier.features.map((feature) => (
                         <li key={feature}>• {feature}</li>
                       ))}
                     </ul>
-                    {tier.name === 'Domination' && (
-                      <p className="text-xs text-muted-foreground mt-2">
-                        {dominationGeoNoteLead}{' '}
-                        <Link href={geoOffer.href} className="text-primary hover:underline">
-                          {dominationGeoNoteCta} {geoOffer.offerName}
-                        </Link>
-                        .
-                      </p>
-                    )}
                     <Button
                       size="sm"
                       className={`mt-3 ${tier.highlighted ? 'bg-green-600 hover:bg-green-700 text-white' : 'bg-green-600/90 hover:bg-green-700 text-white'}`}
@@ -621,7 +715,6 @@ export default function LocalSEOPage() {
                   </div>
                 ))}
               </div>
-              <p className="text-sm text-muted-foreground text-center mt-6">{multiLocationMonthlyNote}</p>
             </div>
           </div>
         </section>
@@ -997,7 +1090,7 @@ export default function LocalSEOPage() {
                   How much does local SEO cost in Volusia County?
                 </AccordionTrigger>
                 <AccordionContent className="text-muted-foreground">
-                  For most Volusia County service businesses, published monthly plans are {localSeoLadderSummary} depending on how many cities you are targeting and how competitive your category is. Holly Hill and DeLand are less expensive to rank in than Daytona Beach proper. We have a full breakdown of what drives the cost on our{' '}
+                  {offerLadderProse} Scope depends on how many cities you are targeting and how competitive your category is. Holly Hill and DeLand are less expensive to rank in than Daytona Beach proper. We have a full breakdown of what drives the cost on our{' '}
                   <Link href="/pricing" className="text-primary hover:underline">pricing page</Link>
                   {' '}and a detailed guide to{' '}
                   <Link href="/blog/how-much-does-local-seo-cost-daytona-beach" className="text-primary hover:underline">

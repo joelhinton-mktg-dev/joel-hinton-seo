@@ -3,6 +3,10 @@ import Link from "next/link";
 import { COPYRIGHT_YEAR, SITE_EMAIL, SITE_PHONE_DISPLAY } from "@/data/site";
 import PreferredSourceButton from "./PreferredSourceButton";
 
+// Google Business Profile map embed (Share > Embed a map on the AIO Growth SEO listing).
+const GBP_MAP_EMBED_SRC =
+  "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d223373.12982679!2d-81.26136371871975!3d28.98129118013753!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x33ead3e8704e081%3A0x9d4d6255df68c32b!2sAIO%20Growth%20SEO!5e0!3m2!1sen!2sus!4v1797374237501!5m2!1sen!2sus";
+
 const Footer = () => {
   return (
     <footer className="bg-foreground text-background py-16">
@@ -76,6 +80,22 @@ const Footer = () => {
               <li><Link href="/results" className="hover:text-background transition-colors">Case Studies</Link></li>
               <li><Link href="/pricing" className="hover:text-background transition-colors">Pricing</Link></li>
             </ul>
+          </div>
+        </div>
+
+        {/* Google Business Profile map embed */}
+        <div className="mt-12">
+          <h4 className="font-semibold mb-4">Find Us on Google</h4>
+          <div className="rounded-lg overflow-hidden">
+            <iframe
+              src={GBP_MAP_EMBED_SRC}
+              title="AIO Growth SEO on Google Maps"
+              className="w-full h-[240px] block"
+              style={{ border: 0 }}
+              loading="lazy"
+              allowFullScreen
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
           </div>
         </div>
 

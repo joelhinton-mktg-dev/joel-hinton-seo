@@ -39,7 +39,7 @@ import {
   OfferStack,
   ActivityFeed,
 } from '../components';
-import { monthlyTiers, setupTiers } from '@/data/pricing';
+import { geoOffer, guidanceAttach, installOffer } from '@/data/pricing';
 
 // ─── Shared State ────────────────────────────────────────────────────────────
 const SPOTS_CONFIG = { total: 5, filled: 0 };
@@ -109,12 +109,12 @@ const comparisonRows = [
   {
     category: 'Setup Cost',
     traditional: '$2,500–5,000',
-    aio: '$750 (50% off — limited)',
+    aio: `${installOffer.priceRange}, ${installOffer.billing}`,
   },
   {
     category: 'Monthly Retainer',
     traditional: '$1,500–3,000/mo',
-    aio: monthlyTiers[0].price,
+    aio: `None required (optional ${guidanceAttach.name}, ${guidanceAttach.price})`,
   },
   {
     category: 'Time to Results',
@@ -141,7 +141,7 @@ const comparisonRows = [
   {
     category: 'Contract',
     traditional: '12-month lock-in',
-    aio: 'Month-to-month after setup',
+    aio: 'One-time install, no retainer',
   },
   {
     category: 'AI Search Visibility',
@@ -240,14 +240,14 @@ const faqItems = [
       "Most clients see measurable movement within 60–90 days. You'll have a full content runway built in your first 30 days, with ongoing link building and optimization compounding results month over month.",
   },
   {
-    question: 'What happens after all 5 spots are filled?',
+    question: 'Is there a monthly fee?',
     answer:
-      `The 50% setup discount closes permanently. New clients after that pay the standard ${setupTiers[0].price} setup fee. Monthly pricing stays at ${monthlyTiers[0].price} regardless.`,
+      `No retainer is required. The ${installOffer.name} is ${installOffer.priceRange}, ${installOffer.billing}. Install buyers can add ${guidanceAttach.name} at ${guidanceAttach.price}. Mid-size and multi-location businesses that want it run for them can choose ${geoOffer.offerName}: ${geoOffer.build} to build plus ${geoOffer.monthly.replace('/mo', '')} a month.`,
   },
   {
     question: 'Is there a long-term contract or commitment?',
     answer:
-      'No. After the one-time setup fee, the monthly retainer is month-to-month. You can cancel anytime with no penalties or fees.',
+      `No. The install is a one-time fee and there is no retainer to sign. ${guidanceAttach.name} is optional.`,
   },
   {
     question: 'What size local businesses do you work with?',
@@ -433,7 +433,7 @@ function TransparencyCards() {
           className="text-center mb-12"
         >
           <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-            Why Our Monthly Retainer Is Lower Than You&apos;d Expect
+            Why Our Pricing Is Lower Than You&apos;d Expect
           </h2>
         </motion.div>
 
@@ -520,7 +520,7 @@ export default function LocalSEOOfferPage() {
         subheadline="An AI-powered Local SEO system that generates consistent visibility, content, and backlinks — built by an 11-year SEO veteran who&apos;s scaled local business traffic by 250%+"
         ctaText="Apply for a Spot"
         onCtaClick={openModal}
-        badgeText="Limited — 5 Spots at 50% Off"
+        badgeText="Limited: 5 Spots"
         secondaryCtaText="Book a Free Strategy Call"
         secondaryCtaHref="https://calendly.com/joel-aiogrowthseo/30min"
         spotsConfig={SPOTS_CONFIG}
@@ -569,8 +569,8 @@ export default function LocalSEOOfferPage() {
 
       {/* 10. Offer Stack */}
       <OfferStack
-        title="The Local SEO System Launch Offer"
-        subtitle="First 5 clients only — offer closes when the 5th spot is filled"
+        title="The Local SEO System Offer"
+        subtitle="A one-time install you run, or done for you. Limited to 5 new clients."
         spotsConfig={SPOTS_CONFIG}
         onApplyClick={openModal}
       />
@@ -595,10 +595,10 @@ export default function LocalSEOOfferPage() {
             transition={{ duration: 0.5 }}
           >
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
-              Only {SPOTS_CONFIG.total} Spots at This Price
+              Only {SPOTS_CONFIG.total} Spots Available
             </h2>
             <p className="text-lg text-emerald-100 mb-8 max-w-2xl mx-auto">
-              Month-to-month after setup. No lock-in. Cancel anytime.
+              One-time install. No retainer required. You own everything.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button
@@ -623,7 +623,7 @@ export default function LocalSEOOfferPage() {
 
       {/* 14. Sticky Footer */}
       <StickyFooterCTA
-        text={`Only ${SPOTS_CONFIG.total} Spots Left at 50% Off`}
+        text={`Only ${SPOTS_CONFIG.total} Spots Left`}
         buttonText="Apply Now"
         onCtaClick={openModal}
       />

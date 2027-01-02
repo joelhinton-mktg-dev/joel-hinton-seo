@@ -184,8 +184,8 @@ export default function ContactPage() {
                   <div className="flex items-start gap-3">
                     <MapPin className="w-5 h-5 text-primary mt-1" />
                     <div>
-                      <p className="font-semibold">Office Address</p>
-                      <p className="text-muted-foreground">123 Main Street<br />Daytona Beach, FL 32114</p>
+                      <p className="font-semibold">Location</p>
+                      <p className="text-muted-foreground">Daytona Beach, FL<br />Remote-first, serving Volusia County</p>
                     </div>
                   </div>
 
@@ -465,7 +465,6 @@ export default function ContactPage() {
               "name": "AIO Growth SEO",
               "address": {
                 "@type": "PostalAddress",
-                "streetAddress": "123 Main Street",
                 "addressLocality": "Daytona Beach",
                 "addressRegion": "FL",
                 "postalCode": "32114",
